@@ -1,0 +1,46 @@
+[0m22:16:35.583812 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109380af0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af54700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af54a30>]}
+
+
+============================== 22:16:35.587019 | 9356dca7-2ff1-491a-a7c9-0602891396d4 ==============================
+[0m22:16:35.587019 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m22:16:35.587389 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'partial_parse': 'True', 'write_json': 'True', 'debug': 'False', 'quiet': 'False', 'profiles_dir': '/Users/atipahadiya/.dbt', 'static_parser': 'True', 'log_format': 'default', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'fail_fast': 'False', 'version_check': 'True', 'invocation_command': 'dbt init olist_dbt_project', 'log_path': 'logs', 'use_colors': 'True', 'printer_width': '80', 'target_path': 'None', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'no_print': 'None'}
+[0m22:16:35.596312 [debug] [MainThread]: Starter project path: /Users/atipahadiya/Documents/DE-ClassWork/week-6/ati-olist_ecommerce_pipeline/dbt_env/lib/python3.9/site-packages/dbt/include/starter_project
+[0m22:16:35.601554 [info ] [MainThread]: 
+Your new dbt project "olist_dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:16:35.601880 [info ] [MainThread]: Setting up your profile.
+[0m22:26:19.854364 [info ] [MainThread]: Profile olist_dbt_project written to /Users/atipahadiya/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m22:26:19.863693 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 584.358, "process_in_blocks": "0", "process_kernel_time": 0.183013, "process_mem_max_rss": "116867072", "process_out_blocks": "0", "process_user_time": 1.078815}
+[0m22:26:19.864849 [debug] [MainThread]: Command `dbt init` succeeded at 22:26:19.864598 after 584.36 seconds
+[0m22:26:19.865950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109380af0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10af350a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aff99a0>]}
+[0m22:26:19.866912 [debug] [MainThread]: Flushing usage events
+[0m22:26:20.379564 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:53:56.499476 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103bb4970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c5a820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c5ab50>]}
+
+
+============================== 15:53:56.503719 | 5595630c-fb80-4c79-aba7-17ca56f6bc35 ==============================
+[0m15:53:56.503719 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m15:53:56.504119 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'profiles_dir': '/Users/atipahadiya/.dbt', 'indirect_selection': 'eager', 'log_path': 'logs', 'debug': 'False', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'target_path': 'None', 'use_colors': 'True', 'log_cache_events': 'False', 'empty': 'None', 'partial_parse': 'True', 'log_format': 'default', 'no_print': 'None', 'introspect': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt docs generate', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'static_parser': 'True', 'quiet': 'False', 'write_json': 'True', 'printer_width': '80'}
+[0m15:53:56.504617 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/atipahadiya/Documents/DE-ClassWork/week-6/ati-olist_ecommerce_pipeline/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m15:53:56.506043 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": false, "command_wall_clock_time": 0.050339334, "process_in_blocks": "0", "process_kernel_time": 0.1003, "process_mem_max_rss": "95977472", "process_out_blocks": "0", "process_user_time": 0.779893}
+[0m15:53:56.506336 [debug] [MainThread]: Command `dbt docs generate` failed at 15:53:56.506272 after 0.05 seconds
+[0m15:53:56.506537 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x103bb4970>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c5a0a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104c5a0d0>]}
+[0m15:53:56.506733 [debug] [MainThread]: Flushing usage events
+[0m15:53:56.980727 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,15 @@
+stockstream:
+  outputs:
+    dev:
+      type: snowflake
+      account: LBLURYJ-TY86498
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: ACCOUNTADMIN
+      database: STOCKSTREAM
+      warehouse: STOCKSTREAM_WH
+      schema: STAGING
+      threads: 4
+      client_session_keep_alive: False
+      query_tag: dbt_stockstream
+  target: dev

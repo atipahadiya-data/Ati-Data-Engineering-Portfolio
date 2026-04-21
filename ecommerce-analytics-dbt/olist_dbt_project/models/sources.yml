@@ -1,0 +1,33 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Raw data ingested from the Olist Brazilian E-Commerce dataset.
+    database: OLIST_DB
+    schema: RAW
+
+    tables:
+
+      - name: orders
+        description: Contains order level information including timestamps and status.
+
+      - name: customers
+        description: Customer information including location and unique identifiers.
+
+      - name: order_items
+        description: Line item details for each order including product and seller information.
+
+      - name: payments
+        description: Payment transactions associated with each order.
+
+      - name: reviews
+        description: Customer reviews and ratings for completed orders.
+
+      - name: products
+        description: Product catalog including category and physical attributes.
+
+      - name: sellers
+        description: Seller information including seller location.
+
+      - name: geolocation
+        description: Geographic location data used for mapping customer and seller locations.

@@ -1,0 +1,28 @@
+[0m22:40:20.226683 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10585a650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1058be190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1058be8d0>]}
+
+
+============================== 22:40:20.229495 | 8cfac7ed-75cb-4679-8bee-7e6a967606b5 ==============================
+[0m22:40:20.229495 [info ] [MainThread]: Running with dbt=1.9.10
+[0m22:40:20.229814 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt init', 'version_check': 'True', 'use_experimental_parser': 'False', 'warn_error': 'None', 'printer_width': '80', 'use_colors': 'True', 'fail_fast': 'False', 'write_json': 'True', 'profiles_dir': '/Users/atipahadiya/.dbt', 'target_path': 'None', 'static_parser': 'True', 'log_path': 'logs', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'debug': 'False', 'log_format': 'default', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'quiet': 'False', 'empty': 'None'}
+[0m22:40:43.563080 [info ] [MainThread]: A project called stockstream already exists here.
+[0m22:40:43.568604 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 23.377237, "process_in_blocks": "0", "process_kernel_time": 0.150569, "process_mem_max_rss": "105873408", "process_out_blocks": "0", "process_user_time": 0.701598}
+[0m22:40:43.569577 [debug] [MainThread]: Command `dbt init` succeeded at 22:40:43.569411 after 23.38 seconds
+[0m22:40:43.570190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105852750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1058a4c90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1055ba190>]}
+[0m22:40:43.570798 [debug] [MainThread]: Flushing usage events
+[0m22:40:44.094413 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:40:52.116641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10520ec10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10520f090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10542b010>]}
+
+
+============================== 22:40:52.119448 | da3c7f31-217f-451e-8034-01b69f6b7a5d ==============================
+[0m22:40:52.119448 [info ] [MainThread]: Running with dbt=1.9.10
+[0m22:40:52.119809 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'log_path': 'logs', 'log_cache_events': 'False', 'warn_error': 'None', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'debug': 'False', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'indirect_selection': 'eager', 'empty': 'False', 'partial_parse': 'True', 'fail_fast': 'False', 'profiles_dir': '/Users/atipahadiya/.dbt', 'quiet': 'False'}
+[0m22:40:52.120122 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/atipahadiya/Documents/DE-ClassWork/week-8/capstone1-class/FASTAPI_KAFKA_S3/stockstream/transformation/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:40:52.121170 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.037437458, "process_in_blocks": "0", "process_kernel_time": 0.128339, "process_mem_max_rss": "104792064", "process_out_blocks": "0", "process_user_time": 0.680183}
+[0m22:40:52.121654 [debug] [MainThread]: Command `dbt run` failed at 22:40:52.121594 after 0.04 seconds
+[0m22:40:52.121877 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x100d2cc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053fab10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053c9750>]}
+[0m22:40:52.122080 [debug] [MainThread]: Flushing usage events
+[0m22:40:52.567474 [debug] [MainThread]: An error was encountered while trying to flush usage events

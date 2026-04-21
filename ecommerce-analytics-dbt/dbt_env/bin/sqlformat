@@ -1,0 +1,6 @@
+#!/Users/atipahadiya/Documents/DE-ClassWork/week-6/ati-olist_ecommerce_pipeline/dbt_env/bin/python3
+import sys
+from sqlparse.__main__ import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())

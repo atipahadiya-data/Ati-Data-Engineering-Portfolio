@@ -1,0 +1,272 @@
+##############################################################################
+# orchestration/docker-compose.yml
+#
+# PURPOSE:
+#   Starts all Apache Airflow services together with one command.
+#   Defines the complete Airflow infrastructure for StockStream.
+#
+# CHANGES FROM PREVIOUS VERSION:
+#   1. build context changed from . to .. so Docker can access
+#      transformation/ folder for copying dbt project files
+#   2. env_file added to each service individually
+#      so all credentials from .env are available in containers
+#   3. dockerfile path updated to orchestration/Dockerfile
+#
+# HOW TO START:
+#   cd orchestration
+#   docker-compose --env-file ../.env up --build
+#
+# HOW TO ACCESS UI:
+#   http://localhost:8080
+#   Username: admin
+#   Password: admin
+#
+# HOW TO STOP:
+#   docker-compose down
+#
+# HOW TO STOP AND DELETE ALL DATA:
+#   docker-compose down -v
+##############################################################################
+
+
+x-airflow-common: &airflow-common
+
+  build:
+    context: ..
+    # Build context is stockstream/ root folder.
+    # This allows Docker to access:
+    #   orchestration/Dockerfile
+    #   orchestration/requirements.txt
+    #   transformation/stockstream/ (dbt project)
+    # Without this, COPY ../transformation/ would fail.
+
+    dockerfile: orchestration/Dockerfile
+    # Path to Dockerfile relative to build context (stockstream/)
+
+  environment: &airflow-common-env
+
+    AIRFLOW__CORE__EXECUTOR: CeleryExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+    AIRFLOW__CELERY__RESULT_BACKEND: db+postgresql://airflow:airflow@postgres/airflow
+    AIRFLOW__CELERY__BROKER_URL: redis://:@redis:6379/0
+    AIRFLOW__CORE__FERNET_KEY: ''
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'true'
+    AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+    AIRFLOW__API__AUTH_BACKENDS: 'airflow.api.auth.backend.basic_auth,airflow.api.auth.backend.session'
+    AIRFLOW__WEBSERVER__EXPOSE_CONFIG: 'true'
+
+    # ── STOCKSTREAM CREDENTIALS ───────────────────────────
+    # These are read from .env via env_file in each service.
+    # Listed here as pass-through so Airflow tasks can read them
+    # with os.getenv() inside DAG task functions.
+
+    KAFKA_BOOTSTRAP_SERVER: ${KAFKA_BOOTSTRAP_SERVER}
+    KAFKA_API_KEY: ${KAFKA_API_KEY}
+    KAFKA_API_SECRET: ${KAFKA_API_SECRET}
+    KAFKA_TOPIC_TRADES: ${KAFKA_TOPIC_TRADES}
+    KAFKA_TOPIC_QUOTES: ${KAFKA_TOPIC_QUOTES}
+    KAFKA_TOPIC_FUNDAMENTALS: ${KAFKA_TOPIC_FUNDAMENTALS}
+
+    SNOWFLAKE_ACCOUNT: ${SNOWFLAKE_ACCOUNT}
+    SNOWFLAKE_USER: ${SNOWFLAKE_USER}
+    SNOWFLAKE_PASSWORD: ${SNOWFLAKE_PASSWORD}
+    SNOWFLAKE_DATABASE: ${SNOWFLAKE_DATABASE}
+    SNOWFLAKE_WAREHOUSE: ${SNOWFLAKE_WAREHOUSE}
+    SNOWFLAKE_ROLE: ${SNOWFLAKE_ROLE}
+    SNOWFLAKE_STREAMING_SCHEMA: ${SNOWFLAKE_STREAMING_SCHEMA}
+
+    AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+    AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+    AWS_REGION: ${AWS_REGION}
+    S3_BUCKET: ${S3_BUCKET}
+
+    API_BASE_URL: http://host.docker.internal:8000
+    # host.docker.internal resolves to your Mac's IP from inside Docker
+    # Allows Airflow containers to call FastAPI running on your Mac
+
+    DBT_PROJECT_DIR: /opt/airflow/dbt/stockstream
+
+  volumes:
+    - ./dags:/opt/airflow/dags
+    # Mounts local dags/ folder into container
+    # Changes to DAG files on Mac reflect immediately in container
+
+    - airflow_logs:/opt/airflow/logs
+    - airflow_plugins:/opt/airflow/plugins
+
+  depends_on: &airflow-common-depends-on
+    redis:
+      condition: service_healthy
+    postgres:
+      condition: service_healthy
+
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+    # Allows containers to reach services on your Mac
+
+
+##############################################################################
+# SERVICES
+##############################################################################
+
+services:
+
+  # ──────────────────────────────────────────────────────────
+  # POSTGRES
+  # ──────────────────────────────────────────────────────────
+
+  postgres:
+    image: postgres:13
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    volumes:
+      - postgres_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 10s
+      retries: 5
+      start_period: 5s
+    restart: always
+
+
+  # ──────────────────────────────────────────────────────────
+  # REDIS
+  # ──────────────────────────────────────────────────────────
+
+  redis:
+    image: redis:7.2-bookworm
+    expose:
+      - 6379
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 30s
+      retries: 50
+      start_period: 30s
+    restart: always
+
+
+  # ──────────────────────────────────────────────────────────
+  # AIRFLOW WEBSERVER
+  # ──────────────────────────────────────────────────────────
+
+  airflow-webserver:
+    <<: *airflow-common
+    command: webserver
+    env_file:
+      - ../.env
+      # Loads all credentials from stockstream/.env
+      # into this container at runtime
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+
+  # ──────────────────────────────────────────────────────────
+  # AIRFLOW SCHEDULER
+  # ──────────────────────────────────────────────────────────
+
+  airflow-scheduler:
+    <<: *airflow-common
+    command: scheduler
+    env_file:
+      - ../.env
+    healthcheck:
+      test: ["CMD-SHELL", 'airflow jobs check --job-type SchedulerJob --hostname "$${HOSTNAME}"']
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+
+  # ──────────────────────────────────────────────────────────
+  # AIRFLOW WORKER
+  # ──────────────────────────────────────────────────────────
+
+  airflow-worker:
+    <<: *airflow-common
+    command: celery worker
+    env_file:
+      - ../.env
+    environment:
+      <<: *airflow-common-env
+      DUMB_INIT_SETSID: "0"
+    healthcheck:
+      test:
+        - "CMD-SHELL"
+        - 'celery --app airflow.executors.celery_executor.app inspect ping -d "celery@$${HOSTNAME}"'
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+
+  # ──────────────────────────────────────────────────────────
+  # AIRFLOW INIT
+  # ──────────────────────────────────────────────────────────
+
+  airflow-init:
+    <<: *airflow-common
+    entrypoint: /bin/bash
+    env_file:
+      - ../.env
+    command:
+      - -c
+      - |
+        airflow db upgrade
+        airflow users create \
+          --username admin \
+          --firstname Admin \
+          --lastname User \
+          --role Admin \
+          --email admin@stockstream.com \
+          --password admin
+        echo "Airflow initialized successfully"
+    environment:
+      <<: *airflow-common-env
+      _AIRFLOW_DB_UPGRADE: 'true'
+      _AIRFLOW_WWW_USER_CREATE: 'true'
+      _AIRFLOW_WWW_USER_USERNAME: admin
+      _AIRFLOW_WWW_USER_PASSWORD: admin
+    user: "0:0"
+
+
+##############################################################################
+# VOLUMES
+##############################################################################
+
+volumes:
+  postgres_db:
+  airflow_logs:
+  airflow_plugins:
+
+
+##############################################################################
+# NETWORKS
+##############################################################################
+
+networks:
+  default:
+    name: stockstream_airflow

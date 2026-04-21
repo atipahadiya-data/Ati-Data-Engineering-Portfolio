@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: fct_order_items
+    description: >
+      Fact table containing order item level transactions.
+      This model joins staged order item data with staged order
+      information to provide a complete view of product purchases.
+      Each row represents a single item within an order and includes
+      pricing, freight cost, customer identifier, and purchase timestamp.
+
+    columns:
+      - name: order_id
+        description: Unique identifier for the order.
+
+      - name: product_id
+        description: Identifier of the purchased product.
+
+      - name: seller_id
+        description: Identifier of the seller fulfilling the order.
+
+      - name: price
+        description: Price of the product item.
+
+      - name: freight_value
+        description: Shipping cost associated with the item.
+
+      - name: customer_id
+        description: Identifier of the customer who placed the order.
+
+      - name: order_purchase_timestamp
+        description: Timestamp when the order was placed.

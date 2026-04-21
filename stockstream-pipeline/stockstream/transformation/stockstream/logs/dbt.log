@@ -1,0 +1,3315 @@
+[0m22:41:50.890206 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x120c3b250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x120ca5b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x120ca6790>]}
+
+
+============================== 22:41:50.892736 | 02814fe1-40a0-41e7-9a5b-66b5042a52e0 ==============================
+[0m22:41:50.892736 [info ] [MainThread]: Running with dbt=1.9.10
+[0m22:41:50.893068 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'write_json': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'log_path': '/Users/atipahadiya/Documents/DE-ClassWork/week-8/capstone1-class/FASTAPI_KAFKA_S3/stockstream/transformation/stockstream/logs', 'static_parser': 'True', 'debug': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'partial_parse': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'introspect': 'True', 'printer_width': '80', 'empty': 'False', 'profiles_dir': '/Users/atipahadiya/Documents/DE-ClassWork/week-8/capstone1-class/FASTAPI_KAFKA_S3/stockstream/transformation/stockstream', 'invocation_command': 'dbt run', 'warn_error': 'None'}
+[0m22:41:50.896054 [error] [MainThread]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'SNOWFLAKE_USER'
+[0m22:41:50.897407 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.03852425, "process_in_blocks": "0", "process_kernel_time": 0.144414, "process_mem_max_rss": "105578496", "process_out_blocks": "0", "process_user_time": 0.707306}
+[0m22:41:50.897672 [debug] [MainThread]: Command `dbt run` failed at 22:41:50.897618 after 0.04 seconds
+[0m22:41:50.897859 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x120cc7610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x120cc7890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x100b88c50>]}
+[0m22:41:50.898045 [debug] [MainThread]: Flushing usage events
+[0m22:41:51.340948 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:46:44.040799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10699e4d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1069eaa90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1069f2b50>]}
+
+
+============================== 22:46:44.043443 | 53fe39de-2a81-475a-a14e-c68eaa8ab2f4 ==============================
+[0m22:46:44.043443 [info ] [MainThread]: Running with dbt=1.9.10
+[0m22:46:44.043768 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'debug': 'False', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'warn_error': 'None', 'introspect': 'True', 'invocation_command': 'dbt debug', 'empty': 'None', 'write_json': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'partial_parse': 'True', 'log_cache_events': 'False', 'static_parser': 'True', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'printer_width': '80', 'log_path': '/Users/atipahadiya/Documents/DE-ClassWork/week-8/capstone1-class/FASTAPI_KAFKA_S3/stockstream/transformation/stockstream/logs', 'profiles_dir': '/Users/atipahadiya/Documents/DE-ClassWork/week-8/capstone1-class/FASTAPI_KAFKA_S3/stockstream/transformation/stockstream', 'log_format': 'default', 'quiet': 'False', 'version_check': 'True'}
+[0m22:46:44.052161 [info ] [MainThread]: dbt version: 1.9.10
+[0m22:46:44.052417 [info ] [MainThread]: python version: 3.11.15
+[0m22:46:44.052581 [info ] [MainThread]: python path: /opt/homebrew/opt/python@3.11/bin/python3.11
+[0m22:46:44.052718 [info ] [MainThread]: os info: macOS-14.1.2-arm64-arm-64bit
+[0m22:46:44.055849 [error] [MainThread]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'SNOWFLAKE_USER'
+[0m22:46:44.057473 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.050035458, "process_in_blocks": "0", "process_kernel_time": 0.14681, "process_mem_max_rss": "106217472", "process_out_blocks": "0", "process_user_time": 0.690175}
+[0m22:46:44.057813 [debug] [MainThread]: Command `dbt debug` failed at 22:46:44.057726 after 0.05 seconds
+[0m22:46:44.058071 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106a1f950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106a1f850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106ab6fd0>]}
+[0m22:46:44.058289 [debug] [MainThread]: Flushing usage events
+[0m22:46:44.555488 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:09:19.158147 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a38d250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3b6850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3b6f90>]}
+
+
+============================== 23:09:19.161148 | f60d30ee-f288-41fa-874a-e92aa23706a7 ==============================
+[0m23:09:19.161148 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:09:19.161509 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'write_json': 'True', 'log_path': 'transformation/stockstream/logs', 'cache_selected_only': 'False', 'log_format': 'default', 'partial_parse': 'True', 'no_print': 'None', 'target_path': 'None', 'profiles_dir': '/Users/atipahadiya/.dbt', 'fail_fast': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'warn_error': 'None', 'static_parser': 'True', 'empty': 'False', 'invocation_command': 'dbt run --project-dir transformation/stockstream', 'use_experimental_parser': 'False', 'debug': 'False', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'printer_width': '80', 'version_check': 'True', 'quiet': 'False', 'send_anonymous_usage_stats': 'True'}
+[0m23:09:19.163520 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'stockstream'
+[0m23:09:19.164542 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.04122371, "process_in_blocks": "0", "process_kernel_time": 0.157792, "process_mem_max_rss": "105627648", "process_out_blocks": "0", "process_user_time": 0.683551}
+[0m23:09:19.164793 [debug] [MainThread]: Command `dbt run` failed at 23:09:19.164740 after 0.04 seconds
+[0m23:09:19.164977 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3c3a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a3b6710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a343f10>]}
+[0m23:09:19.165150 [debug] [MainThread]: Flushing usage events
+[0m23:09:22.718506 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:10:21.465752 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104569c90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078ae9d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104569ed0>]}
+
+
+============================== 23:10:21.468542 | 1eddfac2-48d6-4d25-8072-fd95648ba980 ==============================
+[0m23:10:21.468542 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:10:21.468856 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'log_path': 'transformation/stockstream/logs', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'warn_error': 'None', 'cache_selected_only': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'introspect': 'True', 'profiles_dir': '/Users/atipahadiya/.dbt', 'static_parser': 'True', 'quiet': 'False', 'log_format': 'default', 'write_json': 'True', 'empty': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'no_print': 'None', 'log_cache_events': 'False', 'invocation_command': 'dbt run --project-dir transformation/stockstream/', 'target_path': 'None'}
+[0m23:10:21.470909 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Could not find profile named 'stockstream'
+[0m23:10:21.471996 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.043936417, "process_in_blocks": "0", "process_kernel_time": 0.111902, "process_mem_max_rss": "105938944", "process_out_blocks": "0", "process_user_time": 0.71994}
+[0m23:10:21.472253 [debug] [MainThread]: Command `dbt run` failed at 23:10:21.472195 after 0.04 seconds
+[0m23:10:21.472447 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078c3c90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078c3e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1029e8c50>]}
+[0m23:10:21.472624 [debug] [MainThread]: Flushing usage events
+[0m23:10:21.919070 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:12:51.392649 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10510ea10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105172450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105172b90>]}
+
+
+============================== 23:12:51.395769 | 4cb1b22f-e0f8-4fe5-8294-67d1d764b4a7 ==============================
+[0m23:12:51.395769 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:12:51.396090 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'profiles_dir': '/Users/atipahadiya/.dbt', 'log_format': 'default', 'partial_parse': 'True', 'empty': 'False', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'no_print': 'None', 'log_cache_events': 'False', 'printer_width': '80', 'static_parser': 'True', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'quiet': 'False', 'log_path': 'transformation/stockstream/logs', 'introspect': 'True', 'warn_error': 'None', 'invocation_command': 'dbt run --project-dir transformation/stockstream', 'debug': 'False', 'fail_fast': 'False', 'write_json': 'True', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'target_path': 'None'}
+[0m23:12:51.399032 [error] [MainThread]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'SNOWFLAKE_USER'
+[0m23:12:51.400387 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.0426465, "process_in_blocks": "0", "process_kernel_time": 0.143248, "process_mem_max_rss": "104841216", "process_out_blocks": "0", "process_user_time": 0.717546}
+[0m23:12:51.400640 [debug] [MainThread]: Command `dbt run` failed at 23:12:51.400591 after 0.04 seconds
+[0m23:12:51.400820 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x100a6cd10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10510f7d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10510d6d0>]}
+[0m23:12:51.401006 [debug] [MainThread]: Flushing usage events
+[0m23:12:51.889044 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:15:30.605334 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109843650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109842fd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10989e050>]}
+
+
+============================== 23:15:30.608454 | cd21accc-12da-49c9-95e7-6604c0899a5e ==============================
+[0m23:15:30.608454 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:15:30.608788 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'log_cache_events': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'empty': 'None', 'write_json': 'True', 'warn_error': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'use_colors': 'True', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'no_print': 'None', 'partial_parse': 'True', 'quiet': 'False', 'fail_fast': 'False', 'introspect': 'True', 'log_path': 'transformation/stockstream/logs', 'profiles_dir': '/Users/atipahadiya/.dbt', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug --project-dir transformation/stockstream', 'target_path': 'None'}
+[0m23:15:30.618332 [info ] [MainThread]: dbt version: 1.9.10
+[0m23:15:30.618595 [info ] [MainThread]: python version: 3.11.15
+[0m23:15:30.618750 [info ] [MainThread]: python path: /opt/homebrew/opt/python@3.11/bin/python3.11
+[0m23:15:30.618885 [info ] [MainThread]: os info: macOS-14.1.2-arm64-arm-64bit
+[0m23:15:30.622391 [error] [MainThread]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'SNOWFLAKE_USER'
+[0m23:15:30.623826 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.052253164, "process_in_blocks": "0", "process_kernel_time": 0.154194, "process_mem_max_rss": "106102784", "process_out_blocks": "0", "process_user_time": 0.722027}
+[0m23:15:30.624121 [debug] [MainThread]: Command `dbt debug` failed at 23:15:30.624023 after 0.05 seconds
+[0m23:15:30.624362 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10989dc90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109843710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109843dd0>]}
+[0m23:15:30.624575 [debug] [MainThread]: Flushing usage events
+[0m23:15:34.244465 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:15:50.541479 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107343890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10738cd50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10656ffd0>]}
+
+
+============================== 23:15:50.545396 | c8956cb0-82f2-490a-849c-438d7d2e22a4 ==============================
+[0m23:15:50.545396 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:15:50.545781 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'profiles_dir': '/Users/atipahadiya/.dbt', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'quiet': 'False', 'printer_width': '80', 'no_print': 'None', 'log_path': 'transformation/stockstream/logs', 'introspect': 'True', 'log_format': 'default', 'partial_parse': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'static_parser': 'True', 'version_check': 'True', 'debug': 'False', 'use_experimental_parser': 'False', 'warn_error': 'None', 'use_colors': 'True', 'empty': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'invocation_command': 'dbt debug --project-dir transformation/stockstream'}
+[0m23:15:50.557769 [info ] [MainThread]: dbt version: 1.9.10
+[0m23:15:50.558177 [info ] [MainThread]: python version: 3.11.15
+[0m23:15:50.558343 [info ] [MainThread]: python path: /opt/homebrew/opt/python@3.11/bin/python3.11
+[0m23:15:50.558482 [info ] [MainThread]: os info: macOS-14.1.2-arm64-arm-64bit
+[0m23:15:50.561784 [error] [MainThread]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'SNOWFLAKE_USER'
+[0m23:15:50.563248 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.0544985, "process_in_blocks": "0", "process_kernel_time": 0.129331, "process_mem_max_rss": "106102784", "process_out_blocks": "0", "process_user_time": 0.73535}
+[0m23:15:50.563602 [debug] [MainThread]: Command `dbt debug` failed at 23:15:50.563512 after 0.05 seconds
+[0m23:15:50.563841 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10738e7d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x100df0c50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107183550>]}
+[0m23:15:50.564051 [debug] [MainThread]: Flushing usage events
+[0m23:15:51.013845 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:20:03.508133 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1044a7b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107cb6e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107cb7590>]}
+
+
+============================== 23:20:03.511034 | 2edffcf5-c827-4a7e-bf4c-009db1e90081 ==============================
+[0m23:20:03.511034 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:20:03.511386 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'empty': 'None', 'use_experimental_parser': 'False', 'debug': 'False', 'profiles_dir': '/Users/atipahadiya/.dbt', 'use_colors': 'True', 'static_parser': 'True', 'write_json': 'True', 'quiet': 'False', 'target_path': 'None', 'fail_fast': 'False', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug --project-dir transformation/stockstream', 'log_format': 'default', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'version_check': 'True', 'log_path': 'transformation/stockstream/logs', 'no_print': 'None', 'warn_error': 'None', 'introspect': 'True'}
+[0m23:20:03.521381 [info ] [MainThread]: dbt version: 1.9.10
+[0m23:20:03.521704 [info ] [MainThread]: python version: 3.11.15
+[0m23:20:03.521891 [info ] [MainThread]: python path: /opt/homebrew/opt/python@3.11/bin/python3.11
+[0m23:20:03.522049 [info ] [MainThread]: os info: macOS-14.1.2-arm64-arm-64bit
+[0m23:20:04.509423 [info ] [MainThread]: Using profiles dir at /Users/atipahadiya/.dbt
+[0m23:20:04.509747 [info ] [MainThread]: Using profiles.yml file at /Users/atipahadiya/.dbt/profiles.yml
+[0m23:20:04.509922 [info ] [MainThread]: Using dbt_project.yml file at transformation/stockstream/dbt_project.yml
+[0m23:20:04.510495 [info ] [MainThread]: adapter type: snowflake
+[0m23:20:04.510708 [info ] [MainThread]: adapter version: 1.9.4
+[0m23:20:04.555266 [info ] [MainThread]: Configuration:
+[0m23:20:04.555546 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:20:04.555712 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:20:04.555851 [info ] [MainThread]: Required dependencies:
+[0m23:20:04.556041 [debug] [MainThread]: Executing "git --help"
+[0m23:20:04.577112 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:20:04.577742 [debug] [MainThread]: STDERR: "b''"
+[0m23:20:04.578010 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:20:04.578516 [info ] [MainThread]: Connection:
+[0m23:20:04.578826 [info ] [MainThread]:   account: LBLURYJ-TY86498
+[0m23:20:04.579034 [info ] [MainThread]:   user: ATI11
+[0m23:20:04.579206 [info ] [MainThread]:   database: STOCKSTREAM
+[0m23:20:04.579358 [info ] [MainThread]:   warehouse: STOCKSTREAM_WH
+[0m23:20:04.579497 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m23:20:04.579631 [info ] [MainThread]:   schema: STAGING
+[0m23:20:04.579766 [info ] [MainThread]:   authenticator: None
+[0m23:20:04.579904 [info ] [MainThread]:   oauth_client_id: None
+[0m23:20:04.580035 [info ] [MainThread]:   query_tag: dbt_stockstream
+[0m23:20:04.580165 [info ] [MainThread]:   client_session_keep_alive: False
+[0m23:20:04.580299 [info ] [MainThread]:   host: None
+[0m23:20:04.580427 [info ] [MainThread]:   port: None
+[0m23:20:04.580559 [info ] [MainThread]:   proxy_host: None
+[0m23:20:04.580692 [info ] [MainThread]:   proxy_port: None
+[0m23:20:04.580822 [info ] [MainThread]:   protocol: None
+[0m23:20:04.580948 [info ] [MainThread]:   connect_retries: 1
+[0m23:20:04.581075 [info ] [MainThread]:   connect_timeout: None
+[0m23:20:04.581203 [info ] [MainThread]:   retry_on_database_errors: False
+[0m23:20:04.581330 [info ] [MainThread]:   retry_all: False
+[0m23:20:04.581455 [info ] [MainThread]:   insecure_mode: False
+[0m23:20:04.581581 [info ] [MainThread]:   reuse_connections: True
+[0m23:20:04.581918 [info ] [MainThread]: Registered adapter: snowflake=1.9.4
+[0m23:20:04.634884 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m23:20:04.668861 [debug] [MainThread]: Using snowflake connection "debug"
+[0m23:20:04.669087 [debug] [MainThread]: On debug: select 1 as id
+[0m23:20:04.669234 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:20:07.437981 [debug] [MainThread]: SQL status: SUCCESS 1 in 2.768 seconds
+[0m23:20:07.441287 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:20:07.442013 [info ] [MainThread]: [32mAll checks passed![0m
+[0m23:20:07.446916 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 3.97289, "process_in_blocks": "0", "process_kernel_time": 0.306156, "process_mem_max_rss": "160071680", "process_out_blocks": "0", "process_user_time": 1.311151}
+[0m23:20:07.447973 [debug] [MainThread]: Command `dbt debug` succeeded at 23:20:07.447735 after 3.97 seconds
+[0m23:20:07.448706 [debug] [MainThread]: Connection 'debug' was left open.
+[0m23:20:07.449184 [debug] [MainThread]: On debug: Close
+[0m23:20:07.536607 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107cc3e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107cc3b10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10287a6d0>]}
+[0m23:20:07.537652 [debug] [MainThread]: Flushing usage events
+[0m23:20:08.000178 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:20:26.601579 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107948c10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106b80450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10796b350>]}
+
+
+============================== 23:20:26.605086 | dafaa4b0-8d81-4845-914e-1874469e236a ==============================
+[0m23:20:26.605086 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:20:26.605500 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'empty': 'False', 'log_path': 'transformation/stockstream/logs', 'write_json': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/Users/atipahadiya/.dbt', 'use_colors': 'True', 'printer_width': '80', 'no_print': 'None', 'partial_parse': 'True', 'warn_error': 'None', 'introspect': 'True', 'static_parser': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt run --project-dir transformation/stockstream', 'debug': 'False', 'target_path': 'None'}
+[0m23:20:26.930336 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107955050>]}
+[0m23:20:26.956106 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12139a450>]}
+[0m23:20:26.956684 [info ] [MainThread]: Registered adapter: snowflake=1.9.4
+[0m23:20:27.016061 [debug] [MainThread]: checksum: c40cca0353c9a9b4dbd2a57cdc3e2440f5c9a71a795694b25a51e704baaf554e, vars: {}, profile: , target: , version: 1.9.10
+[0m23:20:27.016569 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m23:20:27.016804 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1213e5f10>]}
+[0m23:20:27.541564 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1219c1a50>]}
+[0m23:20:27.575190 [debug] [MainThread]: Wrote artifact WritableManifest to transformation/stockstream/target/manifest.json
+[0m23:20:27.582678 [debug] [MainThread]: Wrote artifact SemanticManifest to transformation/stockstream/target/semantic_manifest.json
+[0m23:20:27.592848 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122733250>]}
+[0m23:20:27.593128 [info ] [MainThread]: Found 10 models, 3 sources, 507 macros
+[0m23:20:27.593310 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12189ac50>]}
+[0m23:20:27.594331 [info ] [MainThread]: 
+[0m23:20:27.594525 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:20:27.594679 [info ] [MainThread]: 
+[0m23:20:27.594947 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m23:20:27.597304 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_STOCKSTREAM'
+[0m23:20:27.597556 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_STOCKSTREAM'
+[0m23:20:27.604168 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_STOCKSTREAM'
+[0m23:20:27.605557 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_STOCKSTREAM'
+[0m23:20:27.665879 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM"
+[0m23:20:27.666157 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM"
+[0m23:20:27.666376 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM"
+[0m23:20:27.666596 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM"
+[0m23:20:27.666757 [debug] [ThreadPool]: On list_STOCKSTREAM: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM"} */
+show terse schemas in database STOCKSTREAM
+    limit 10000
+[0m23:20:27.666939 [debug] [ThreadPool]: On list_STOCKSTREAM: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM"} */
+show terse schemas in database STOCKSTREAM
+    limit 10000
+[0m23:20:27.667139 [debug] [ThreadPool]: On list_STOCKSTREAM: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM"} */
+show terse schemas in database STOCKSTREAM
+    limit 10000
+[0m23:20:27.667305 [debug] [ThreadPool]: On list_STOCKSTREAM: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM"} */
+show terse schemas in database STOCKSTREAM
+    limit 10000
+[0m23:20:27.667468 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:20:27.667620 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:20:27.667772 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:20:27.667913 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:20:29.358712 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.691 seconds
+[0m23:20:29.360084 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.692 seconds
+[0m23:20:29.715692 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 2.048 seconds
+[0m23:20:29.838013 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 2.170 seconds
+[0m23:20:29.844051 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_STOCKSTREAM, now list_STOCKSTREAM_DIM)
+[0m23:20:29.845213 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_STOCKSTREAM, now list_STOCKSTREAM_MART)
+[0m23:20:29.846029 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_STOCKSTREAM, now list_STOCKSTREAM_STAGING)
+[0m23:20:29.853131 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_STOCKSTREAM, now list_STOCKSTREAM_FCT)
+[0m23:20:29.862444 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_DIM"
+[0m23:20:29.865103 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_MART"
+[0m23:20:29.867604 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_STAGING"
+[0m23:20:29.869718 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_FCT"
+[0m23:20:29.870081 [debug] [ThreadPool]: On list_STOCKSTREAM_DIM: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_DIM"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m23:20:29.870417 [debug] [ThreadPool]: On list_STOCKSTREAM_MART: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_MART"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m23:20:29.870737 [debug] [ThreadPool]: On list_STOCKSTREAM_STAGING: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_STAGING"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m23:20:29.871039 [debug] [ThreadPool]: On list_STOCKSTREAM_FCT: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_FCT"} */
+alter session set quoted_identifiers_ignore_case = false;
+[0m23:20:29.939630 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.067 seconds
+[0m23:20:29.945381 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_FCT"
+[0m23:20:29.945883 [debug] [ThreadPool]: On list_STOCKSTREAM_FCT: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_FCT"} */
+show objects in STOCKSTREAM.FCT
+    limit 10000
+    
+;
+[0m23:20:29.948494 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.077 seconds
+[0m23:20:29.950278 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_MART"
+[0m23:20:29.950687 [debug] [ThreadPool]: On list_STOCKSTREAM_MART: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_MART"} */
+show objects in STOCKSTREAM.MART
+    limit 10000
+    
+;
+[0m23:20:29.952599 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.081 seconds
+[0m23:20:29.954498 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_STAGING"
+[0m23:20:29.955623 [debug] [ThreadPool]: On list_STOCKSTREAM_STAGING: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_STAGING"} */
+show objects in STOCKSTREAM.STAGING
+    limit 10000
+    
+;
+[0m23:20:29.956406 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.085 seconds
+[0m23:20:29.959381 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_DIM"
+[0m23:20:29.959982 [debug] [ThreadPool]: On list_STOCKSTREAM_DIM: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_DIM"} */
+show objects in STOCKSTREAM.DIM
+    limit 10000
+    
+;
+[0m23:20:30.029335 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.083 seconds
+[0m23:20:30.030670 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.079 seconds
+[0m23:20:30.033288 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_FCT"
+[0m23:20:30.035096 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_MART"
+[0m23:20:30.036610 [debug] [ThreadPool]: On list_STOCKSTREAM_FCT: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_FCT"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m23:20:30.037814 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.081 seconds
+[0m23:20:30.038838 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.078 seconds
+[0m23:20:30.039302 [debug] [ThreadPool]: On list_STOCKSTREAM_MART: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_MART"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m23:20:30.041677 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_STAGING"
+[0m23:20:30.044165 [debug] [ThreadPool]: Using snowflake connection "list_STOCKSTREAM_DIM"
+[0m23:20:30.045890 [debug] [ThreadPool]: On list_STOCKSTREAM_STAGING: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_STAGING"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m23:20:30.046660 [debug] [ThreadPool]: On list_STOCKSTREAM_DIM: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "connection_name": "list_STOCKSTREAM_DIM"} */
+alter session unset quoted_identifiers_ignore_case;
+[0m23:20:30.110381 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.063 seconds
+[0m23:20:30.119045 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.071 seconds
+[0m23:20:30.121911 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.082 seconds
+[0m23:20:30.137087 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.092 seconds
+[0m23:20:30.139834 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1074955d0>]}
+[0m23:20:30.144708 [debug] [Thread-1 (]: Began running node model.stockstream.dim_date
+[0m23:20:30.145297 [debug] [Thread-2 (]: Began running node model.stockstream.stg_fundamentals
+[0m23:20:30.145860 [debug] [Thread-3 (]: Began running node model.stockstream.stg_quotes
+[0m23:20:30.146961 [debug] [Thread-4 (]: Began running node model.stockstream.stg_trades
+[0m23:20:30.146519 [info ] [Thread-1 (]: 1 of 10 START sql table model DIM.dim_date ..................................... [RUN]
+[0m23:20:30.147746 [info ] [Thread-2 (]: 2 of 10 START sql view model STAGING.stg_fundamentals .......................... [RUN]
+[0m23:20:30.148377 [info ] [Thread-3 (]: 3 of 10 START sql view model STAGING.stg_quotes ................................ [RUN]
+[0m23:20:30.148994 [info ] [Thread-4 (]: 4 of 10 START sql view model STAGING.stg_trades ................................ [RUN]
+[0m23:20:30.149580 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_STOCKSTREAM_DIM, now model.stockstream.dim_date)
+[0m23:20:30.150090 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_STOCKSTREAM_MART, now model.stockstream.stg_fundamentals)
+[0m23:20:30.150566 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly list_STOCKSTREAM_STAGING, now model.stockstream.stg_quotes)
+[0m23:20:30.151062 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly list_STOCKSTREAM_FCT, now model.stockstream.stg_trades)
+[0m23:20:30.151557 [debug] [Thread-1 (]: Began compiling node model.stockstream.dim_date
+[0m23:20:30.151977 [debug] [Thread-2 (]: Began compiling node model.stockstream.stg_fundamentals
+[0m23:20:30.152404 [debug] [Thread-3 (]: Began compiling node model.stockstream.stg_quotes
+[0m23:20:30.152786 [debug] [Thread-4 (]: Began compiling node model.stockstream.stg_trades
+[0m23:20:30.166298 [debug] [Thread-1 (]: Writing injected SQL for node "model.stockstream.dim_date"
+[0m23:20:30.170764 [debug] [Thread-2 (]: Writing injected SQL for node "model.stockstream.stg_fundamentals"
+[0m23:20:30.175100 [debug] [Thread-3 (]: Writing injected SQL for node "model.stockstream.stg_quotes"
+[0m23:20:30.179288 [debug] [Thread-4 (]: Writing injected SQL for node "model.stockstream.stg_trades"
+[0m23:20:30.180661 [debug] [Thread-4 (]: Began executing node model.stockstream.stg_trades
+[0m23:20:30.180997 [debug] [Thread-2 (]: Began executing node model.stockstream.stg_fundamentals
+[0m23:20:30.181303 [debug] [Thread-3 (]: Began executing node model.stockstream.stg_quotes
+[0m23:20:30.181597 [debug] [Thread-1 (]: Began executing node model.stockstream.dim_date
+[0m23:20:30.201382 [debug] [Thread-4 (]: Writing runtime sql for node "model.stockstream.stg_trades"
+[0m23:20:30.203087 [debug] [Thread-2 (]: Writing runtime sql for node "model.stockstream.stg_fundamentals"
+[0m23:20:30.204570 [debug] [Thread-3 (]: Writing runtime sql for node "model.stockstream.stg_quotes"
+[0m23:20:30.217984 [debug] [Thread-1 (]: Writing runtime sql for node "model.stockstream.dim_date"
+[0m23:20:30.221294 [debug] [Thread-3 (]: Using snowflake connection "model.stockstream.stg_quotes"
+[0m23:20:30.221816 [debug] [Thread-3 (]: On model.stockstream.stg_quotes: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.stg_quotes"} */
+create or replace   view STOCKSTREAM.STAGING.stg_quotes
+  
+   as (
+    -- ############################################################################
+-- FILE: transformation/stockstream/models/staging/stg_quotes.sql
+--
+-- PURPOSE:
+--   Cleans and types the raw quote snapshot data from RAW.QUOTES.
+--   Extracts individual fields from the VARIANT raw_data column.
+--
+-- SOURCE:
+--   RAW.QUOTES — raw JSON loaded from S3
+--   Each row = one quote snapshot for one ticker at one moment
+--
+-- DESTINATION:
+--   STOCKSTREAM.STAGING.STG_QUOTES
+--
+-- WHAT THIS MODEL DOES:
+--   1. Extracts fields from VARIANT raw_data column
+--   2. Casts each field to correct data type
+--   3. Handles nulls with sensible defaults
+--   4. Adds derived fields:
+--        spread            = ask - bid
+--        spread_pct        = spread / current_price * 100
+--        daily_change_pct  = (current_price - previous_close) / previous_close * 100
+--        is_market_open    = market_state == REGULAR
+--   5. Filters out records with null ticker or price
+--
+-- MATERIALIZATION:
+--   view — lightweight, no storage cost
+--   Always reflects latest RAW.QUOTES data
+--
+-- HOW TO RUN:
+--   dbt run --select stg_quotes
+--
+-- HOW TO TEST:
+--   dbt test --select stg_quotes
+-- ############################################################################
+
+
+
+
+
+WITH raw_quotes AS (
+
+    SELECT
+        raw_data,
+        source_file,
+        loaded_at
+    FROM STOCKSTREAM.RAW.quotes
+    -- References STOCKSTREAM.RAW.QUOTES
+    -- Defined in models/staging/sources.yml
+
+),
+
+cleaned AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        raw_data:ticker::VARCHAR                        AS ticker,
+        -- Stock symbol
+        -- Example: "AAPL", "GOOGL", "MSFT"
+
+        -- ── TIMESTAMPS ────────────────────────────────────────
+
+        raw_data:ingestion_timestamp::TIMESTAMP_TZ      AS ingestion_timestamp,
+        -- When our FastAPI fetched this quote snapshot
+        -- Quotes do not have a market timestamp like trades do
+        -- The ingestion_timestamp IS the snapshot time
+
+        TRY_TO_DATE(
+            raw_data:ingestion_timestamp::VARCHAR,
+            'YYYY-MM-DD"T"HH24:MI:SS'
+        )                                               AS quote_date,
+        -- Date portion of the snapshot
+        -- Used for daily aggregations in fct and mart models
+
+        -- ── PRICE DATA ────────────────────────────────────────
+
+        raw_data:current_price::FLOAT                   AS current_price,
+        -- Most recent traded price at the time of snapshot
+        -- This is what most people mean by "the stock price"
+
+        raw_data:previous_close::FLOAT                  AS previous_close,
+        -- Official closing price from the previous trading day
+        -- Used to calculate daily change percentage
+
+        COALESCE(raw_data:bid::FLOAT, 0.0)              AS bid,
+        -- Highest price a buyer is willing to pay right now
+        -- COALESCE replaces NULL with 0.0
+        -- NULL happens outside market hours when no active bids exist
+
+        COALESCE(raw_data:ask::FLOAT, 0.0)              AS ask,
+        -- Lowest price a seller is willing to accept right now
+        -- COALESCE replaces NULL with 0.0
+        -- NULL happens outside market hours when no active asks exist
+
+        raw_data:bid_size::INTEGER                      AS bid_size,
+        -- Number of shares available at the bid price
+        -- NULL if not reported by Yahoo Finance
+
+        raw_data:ask_size::INTEGER                      AS ask_size,
+        -- Number of shares available at the ask price
+        -- NULL if not reported by Yahoo Finance
+
+        COALESCE(
+            raw_data:market_state::VARCHAR,
+            'UNKNOWN'
+        )                                               AS market_state,
+        -- Current trading session state
+        -- REGULAR  = normal trading hours 9:30 AM - 4:00 PM ET
+        -- PRE      = pre-market trading
+        -- POST     = after-hours trading
+        -- CLOSED   = market is closed
+        -- UNKNOWN  = not reported by Yahoo Finance (our default)
+
+        -- ── DERIVED FIELDS ────────────────────────────────────
+
+        ROUND(
+            COALESCE(raw_data:ask::FLOAT, 0.0)
+            - COALESCE(raw_data:bid::FLOAT, 0.0),
+            4
+        )                                               AS spread,
+        -- Bid-ask spread = ask - bid
+        -- The cost of executing an immediate trade
+        -- Wide spread = illiquid stock or volatile market
+        -- Narrow spread = liquid stock, tight market
+        -- Example: ask=189.50, bid=189.40 → spread=0.10
+
+        ROUND(
+            CASE
+                WHEN raw_data:current_price::FLOAT > 0
+                THEN (
+                    COALESCE(raw_data:ask::FLOAT, 0.0)
+                    - COALESCE(raw_data:bid::FLOAT, 0.0)
+                ) / raw_data:current_price::FLOAT * 100
+                ELSE NULL
+            END,
+            4
+        )                                               AS spread_pct,
+        -- Spread as a percentage of current price
+        -- More meaningful than raw spread for comparing stocks
+        -- spread_pct = spread / current_price * 100
+        -- Example: spread=0.10, price=189.45
+        --          spread_pct = 0.10 / 189.45 * 100 = 0.053%
+        -- < 0.1% = very liquid
+        -- > 1.0% = illiquid or volatile
+
+        ROUND(
+            CASE
+                WHEN raw_data:previous_close::FLOAT > 0
+                THEN (
+                    raw_data:current_price::FLOAT
+                    - raw_data:previous_close::FLOAT
+                ) / raw_data:previous_close::FLOAT * 100
+                ELSE NULL
+            END,
+            4
+        )                                               AS daily_change_pct,
+        -- Daily price change as a percentage
+        -- Formula: (current_price - previous_close) / previous_close * 100
+        -- Example: current=189.45, previous_close=187.23
+        --          daily_change_pct = (189.45-187.23)/187.23*100 = 1.186%
+        -- Positive = stock is up today
+        -- Negative = stock is down today
+
+        ROUND(
+            raw_data:current_price::FLOAT
+            - raw_data:previous_close::FLOAT,
+            4
+        )                                               AS daily_change_abs,
+        -- Absolute daily price change in dollars
+        -- Formula: current_price - previous_close
+        -- Example: 189.45 - 187.23 = 2.22
+        -- Used alongside daily_change_pct for full picture
+
+        CASE
+            WHEN raw_data:market_state::VARCHAR = 'REGULAR'
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_market_open,
+        -- TRUE only during regular trading hours
+        -- FALSE during pre-market, after-hours, or closed
+        -- Used to filter out non-regular-hours data in analysis
+
+        CASE
+            WHEN raw_data:current_price::FLOAT
+                 > raw_data:previous_close::FLOAT
+            THEN 'UP'
+            WHEN raw_data:current_price::FLOAT
+                 < raw_data:previous_close::FLOAT
+            THEN 'DOWN'
+            ELSE 'FLAT'
+        END                                             AS price_direction,
+        -- Simple directional indicator for the day
+        -- UP   = trading above yesterday's close
+        -- DOWN = trading below yesterday's close
+        -- FLAT = exactly at yesterday's close (rare)
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        source_file,
+        loaded_at
+
+    FROM raw_quotes
+
+),
+
+filtered AS (
+
+    SELECT *
+    FROM cleaned
+    WHERE
+        ticker IS NOT NULL
+        -- Remove records where ticker could not be extracted
+
+        AND current_price IS NOT NULL
+        -- Remove records with no price data
+        -- A quote without a price is meaningless
+
+        AND current_price > 0
+        -- Remove records with zero or negative price
+        -- Physically impossible for a stock price
+
+        AND ingestion_timestamp IS NOT NULL
+        -- Remove records with no timestamp
+
+)
+
+SELECT * FROM filtered
+
+-- ############################################################################
+-- SAMPLE OUTPUT:
+--
+-- ticker            : AAPL
+-- ingestion_timestamp: 2024-03-15 14:32:11.123 +0000
+-- quote_date        : 2024-03-15
+-- current_price     : 189.45
+-- previous_close    : 187.23
+-- bid               : 189.40
+-- ask               : 189.50
+-- bid_size          : 500
+-- ask_size          : 300
+-- market_state      : REGULAR
+-- spread            : 0.1000
+-- spread_pct        : 0.0528
+-- daily_change_pct  : 1.1859
+-- daily_change_abs  : 2.2200
+-- is_market_open    : TRUE
+-- price_direction   : UP
+-- source_file       : raw/quotes/AAPL/2024-03-15.json
+-- loaded_at         : 2024-03-15 14:32:11.123
+-- ############################################################################
+  );
+[0m23:20:30.268373 [debug] [Thread-2 (]: Using snowflake connection "model.stockstream.stg_fundamentals"
+[0m23:20:30.269685 [debug] [Thread-1 (]: Using snowflake connection "model.stockstream.dim_date"
+[0m23:20:30.271059 [debug] [Thread-4 (]: Using snowflake connection "model.stockstream.stg_trades"
+[0m23:20:30.271916 [debug] [Thread-2 (]: On model.stockstream.stg_fundamentals: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.stg_fundamentals"} */
+create or replace   view STOCKSTREAM.STAGING.stg_fundamentals
+  
+   as (
+    -- ############################################################################
+-- FILE: transformation/stockstream/models/staging/stg_fundamentals.sql
+--
+-- PURPOSE:
+--   Cleans and types the raw company fundamentals from RAW.FUNDAMENTALS.
+--   Extracts individual fields from the VARIANT raw_data column.
+--
+-- SOURCE:
+--   RAW.FUNDAMENTALS — raw JSON loaded from S3
+--   Each row = one fundamentals snapshot for one ticker
+--
+-- DESTINATION:
+--   STOCKSTREAM.STAGING.STG_FUNDAMENTALS
+--
+-- WHAT THIS MODEL DOES:
+--   1. Extracts fields from VARIANT raw_data column
+--   2. Casts each field to correct data type
+--   3. Handles nulls — many fundamental fields are optional
+--   4. Adds derived fields:
+--        market_cap_category  large/mid/small cap classification
+--        pe_category          value/growth/expensive classification
+--        has_dividend         boolean flag for dividend payers
+--   5. Filters out records with null ticker
+--
+-- MATERIALIZATION:
+--   view — lightweight, no storage cost
+--
+-- HOW TO RUN:
+--   dbt run --select stg_fundamentals
+--
+-- HOW TO TEST:
+--   dbt test --select stg_fundamentals
+-- ############################################################################
+
+
+
+
+
+WITH raw_fundamentals AS (
+
+    SELECT
+        raw_data,
+        source_file,
+        loaded_at
+    FROM STOCKSTREAM.RAW.fundamentals
+    -- References STOCKSTREAM.RAW.FUNDAMENTALS
+    -- Defined in models/staging/sources.yml
+
+),
+
+cleaned AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        raw_data:ticker::VARCHAR                        AS ticker,
+        -- Stock symbol
+        -- Example: "AAPL", "GOOGL", "MSFT"
+
+        COALESCE(
+            raw_data:company_name::VARCHAR,
+            raw_data:ticker::VARCHAR
+        )                                               AS company_name,
+        -- Full company name
+        -- Example: "Apple Inc.", "Alphabet Inc."
+        -- Falls back to ticker if company name is missing
+
+        -- ── TIMESTAMPS ────────────────────────────────────────
+
+        raw_data:ingestion_timestamp::TIMESTAMP_TZ      AS ingestion_timestamp,
+        -- When our FastAPI fetched this fundamentals snapshot
+
+        TRY_TO_DATE(
+            raw_data:ingestion_timestamp::VARCHAR,
+            'YYYY-MM-DD"T"HH24:MI:SS'
+        )                                               AS snapshot_date,
+        -- Date of this fundamentals snapshot
+        -- Fundamentals change slowly — one snapshot per day is enough
+
+        -- ── CLASSIFICATION ────────────────────────────────────
+
+        COALESCE(
+            raw_data:sector::VARCHAR,
+            'Unknown'
+        )                                               AS sector,
+        -- Broad economic sector
+        -- Example: "Technology", "Healthcare", "Financial Services"
+        -- COALESCE replaces NULL with 'Unknown'
+        -- NULL for ETFs and indices which span multiple sectors
+
+        COALESCE(
+            raw_data:industry::VARCHAR,
+            'Unknown'
+        )                                               AS industry,
+        -- Specific industry within the sector
+        -- Example: "Consumer Electronics", "Software—Application"
+        -- More granular than sector
+
+        -- ── VALUATION METRICS ─────────────────────────────────
+
+        raw_data:market_cap::FLOAT                      AS market_cap,
+        -- Total market value of all outstanding shares in USD
+        -- market_cap = current_price × shares_outstanding
+        -- NULL for newly listed or thinly traded companies
+
+        raw_data:pe_ratio::FLOAT                        AS pe_ratio,
+        -- Trailing Price-to-Earnings ratio
+        -- pe = current_price / earnings_per_share
+        -- NULL for companies with negative earnings
+        -- Higher PE = more expensive or higher growth expected
+
+        raw_data:forward_pe::FLOAT                      AS forward_pe,
+        -- Forward PE based on projected future earnings
+        -- forward_pe < pe_ratio = earnings expected to grow
+        -- forward_pe > pe_ratio = earnings expected to shrink
+
+        raw_data:eps::FLOAT                             AS eps,
+        -- Earnings Per Share over trailing 12 months
+        -- eps = total_net_profit / shares_outstanding
+        -- Negative EPS = company is losing money
+
+        raw_data:dividend_yield::FLOAT                  AS dividend_yield,
+        -- Annual dividend as fraction of current price
+        -- 0.0052 = 0.52% yield
+        -- NULL for growth stocks that pay no dividend
+
+        raw_data:fifty_two_week_high::FLOAT             AS fifty_two_week_high,
+        -- Highest traded price in the last 52 weeks
+        -- Used to gauge how far stock is from yearly peak
+
+        raw_data:fifty_two_week_low::FLOAT              AS fifty_two_week_low,
+        -- Lowest traded price in the last 52 weeks
+        -- Large gap between high and low = high volatility stock
+
+        -- ── DERIVED FIELDS ────────────────────────────────────
+
+        CASE
+            WHEN raw_data:market_cap::FLOAT >= 200000000000
+            THEN 'MEGA_CAP'
+            -- >= $200 billion: Apple, Microsoft, Google
+            WHEN raw_data:market_cap::FLOAT >= 10000000000
+            THEN 'LARGE_CAP'
+            -- $10B - $200B: most S&P 500 companies
+            WHEN raw_data:market_cap::FLOAT >= 2000000000
+            THEN 'MID_CAP'
+            -- $2B - $10B: mid-size companies
+            WHEN raw_data:market_cap::FLOAT >= 300000000
+            THEN 'SMALL_CAP'
+            -- $300M - $2B: smaller companies
+            WHEN raw_data:market_cap::FLOAT IS NOT NULL
+            THEN 'MICRO_CAP'
+            -- < $300M: very small companies
+            ELSE 'UNKNOWN'
+        END                                             AS market_cap_category,
+        -- Classifies company by market capitalization size
+        -- Used in mart_sector_performance for size-based analysis
+        -- Standard Wall Street classification system
+
+        CASE
+            WHEN raw_data:pe_ratio::FLOAT IS NULL
+            THEN 'NO_PE'
+            -- Company has negative earnings — no meaningful PE
+            WHEN raw_data:pe_ratio::FLOAT < 15
+            THEN 'VALUE'
+            -- PE < 15: considered cheap relative to earnings
+            -- Traditional value investing territory
+            WHEN raw_data:pe_ratio::FLOAT < 25
+            THEN 'FAIR_VALUE'
+            -- PE 15-25: fairly valued by historical standards
+            WHEN raw_data:pe_ratio::FLOAT < 40
+            THEN 'GROWTH'
+            -- PE 25-40: investors paying premium for growth
+            ELSE 'EXPENSIVE'
+            -- PE > 40: very expensive, high growth expectations
+        END                                             AS pe_category,
+        -- Classifies stock valuation based on PE ratio
+        -- Used in mart models for valuation analysis
+        -- These thresholds are approximate — vary by sector
+
+        CASE
+            WHEN raw_data:dividend_yield::FLOAT IS NOT NULL
+                 AND raw_data:dividend_yield::FLOAT > 0
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS has_dividend,
+        -- TRUE if the company pays a dividend
+        -- FALSE for growth stocks like TSLA, META (historically)
+        -- Used to segment income stocks from growth stocks
+
+        ROUND(
+            COALESCE(raw_data:fifty_two_week_high::FLOAT, 0)
+            - COALESCE(raw_data:fifty_two_week_low::FLOAT, 0),
+            4
+        )                                               AS fifty_two_week_range,
+        -- 52-week high minus 52-week low
+        -- Measures annual price volatility in dollar terms
+        -- Wide range = highly volatile stock
+        -- Narrow range = stable, low-volatility stock
+
+        ROUND(
+            CASE
+                WHEN raw_data:fifty_two_week_low::FLOAT > 0
+                THEN (
+                    raw_data:fifty_two_week_high::FLOAT
+                    - raw_data:fifty_two_week_low::FLOAT
+                ) / raw_data:fifty_two_week_low::FLOAT * 100
+                ELSE NULL
+            END,
+            2
+        )                                               AS fifty_two_week_range_pct,
+        -- 52-week range as percentage of the 52-week low
+        -- More comparable across stocks of different price levels
+        -- Formula: (high - low) / low * 100
+        -- Example: high=200, low=150
+        --          range_pct = (200-150)/150*100 = 33.33%
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        source_file,
+        loaded_at
+
+    FROM raw_fundamentals
+
+),
+
+filtered AS (
+
+    SELECT *
+    FROM cleaned
+    WHERE
+        ticker IS NOT NULL
+        -- Remove records where ticker could not be extracted
+
+        AND ingestion_timestamp IS NOT NULL
+        -- Remove records with no timestamp
+
+)
+
+SELECT * FROM filtered
+
+-- ############################################################################
+-- SAMPLE OUTPUT:
+--
+-- ticker                 : AAPL
+-- company_name           : Apple Inc.
+-- ingestion_timestamp    : 2024-03-15 14:32:11.123 +0000
+-- snapshot_date          : 2024-03-15
+-- sector                 : Technology
+-- industry               : Consumer Electronics
+-- market_cap             : 2950000000000.0
+-- pe_ratio               : 28.5
+-- forward_pe             : 25.2
+-- eps                    : 6.43
+-- dividend_yield         : 0.0052
+-- fifty_two_week_high    : 198.23
+-- fifty_two_week_low     : 124.17
+-- market_cap_category    : MEGA_CAP
+-- pe_category            : GROWTH
+-- has_dividend           : TRUE
+-- fifty_two_week_range   : 74.06
+-- fifty_two_week_range_pct: 59.72
+-- source_file            : raw/fundamentals/AAPL/2024-03-15.json
+-- loaded_at              : 2024-03-15 14:32:11.123
+-- ############################################################################
+  );
+[0m23:20:30.272688 [debug] [Thread-1 (]: On model.stockstream.dim_date: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.dim_date"} */
+create or replace transient table STOCKSTREAM.DIM.dim_date
+    
+
+    
+    as (-- ############################################################################
+-- FILE: transformation/stockstream/models/dim/dim_date.sql
+--
+-- PURPOSE:
+--   Creates a calendar dimension table with one row per date.
+--   Contains date attributes used for time-based analysis.
+--   FCT and MART models join to this table on trade_date.
+--
+-- SOURCE:
+--   Generated entirely by SQL — no source table needed.
+--   Uses Snowflake's GENERATOR function to create date rows.
+--
+-- DESTINATION:
+--   STOCKSTREAM.DIM.DIM_DATE
+--
+-- WHAT IS A DATE DIMENSION:
+--   Instead of computing date attributes (day of week, quarter,
+--   is_weekend) in every query, we pre-compute them once here.
+--   Any model can then join on date_day to get all attributes.
+--
+--   Example without dim_date:
+--     SELECT DAYOFWEEK(trade_date), QUARTER(trade_date) FROM fct_trades
+--
+--   Example with dim_date:
+--     SELECT d.day_of_week, d.quarter
+--     FROM fct_trades f
+--     JOIN dim_date d ON f.trade_date = d.date_day
+--
+-- DATE RANGE GENERATED:
+--   From 2020-01-01 to 2030-12-31
+--   Covers historical data and future dates for the pipeline
+--
+-- MATERIALIZATION:
+--   table — physical table, rebuilt on every dbt run
+--   Small table (~4000 rows for 10 years) — fast to rebuild
+--
+-- HOW TO RUN:
+--   dbt run --select dim_date
+--
+-- HOW TO TEST:
+--   dbt test --select dim_date
+-- ############################################################################
+
+
+
+
+
+WITH date_spine AS (
+
+    SELECT
+        DATEADD(
+            DAY,
+            SEQ4(),
+            '2020-01-01'::DATE
+        ) AS date_day
+    -- DATEADD(DAY, SEQ4(), start_date) generates a sequence of dates.
+    --
+    -- SEQ4() is a Snowflake function that generates sequential integers
+    -- starting from 0: 0, 1, 2, 3, 4, ...
+    --
+    -- DATEADD(DAY, 0, '2020-01-01') = 2020-01-01
+    -- DATEADD(DAY, 1, '2020-01-01') = 2020-01-02
+    -- DATEADD(DAY, 2, '2020-01-01') = 2020-01-03
+    -- ... and so on
+    --
+    -- This generates one row per day starting from 2020-01-01.
+
+    FROM TABLE(GENERATOR(ROWCOUNT => 4018))
+    -- GENERATOR(ROWCOUNT => 4018) generates exactly 4018 rows.
+    -- 4018 days from 2020-01-01 covers through approximately 2030-12-31.
+    -- 365 days × 11 years ≈ 4015 days + leap year adjustments = 4018
+
+),
+
+final AS (
+
+    SELECT
+
+        -- ── PRIMARY KEY ───────────────────────────────────────
+
+        date_day,
+        -- The date itself — primary key of this dimension.
+        -- FCT tables join to DIM_DATE on this column.
+        -- Format: 2024-03-15 (DATE type)
+
+        -- ── DATE COMPONENTS ───────────────────────────────────
+
+        YEAR(date_day)                                  AS year,
+        -- 4-digit year
+        -- Example: 2024
+
+        QUARTER(date_day)                               AS quarter,
+        -- Quarter of the year: 1, 2, 3, or 4
+        -- Q1 = Jan-Mar, Q2 = Apr-Jun, Q3 = Jul-Sep, Q4 = Oct-Dec
+
+        MONTH(date_day)                                 AS month_number,
+        -- Month as integer: 1-12
+        -- Example: 3 for March
+
+        MONTHNAME(date_day)                             AS month_name,
+        -- Full month name
+        -- Example: "March", "September"
+
+        DAYOFMONTH(date_day)                            AS day_of_month,
+        -- Day within the month: 1-31
+        -- Example: 15 for March 15th
+
+        DAYOFWEEK(date_day)                             AS day_of_week,
+        -- Day of the week as integer
+        -- Snowflake: 0=Sunday, 1=Monday, ..., 6=Saturday
+
+        DAYNAME(date_day)                               AS day_name,
+        -- Full day name
+        -- Example: "Monday", "Friday"
+
+        WEEKOFYEAR(date_day)                            AS week_of_year,
+        -- Week number within the year: 1-53
+        -- Example: week 11 for mid-March
+
+        DAYOFYEAR(date_day)                             AS day_of_year,
+        -- Day number within the year: 1-365 (or 366 for leap years)
+        -- Example: 75 for March 15th in a non-leap year
+
+        -- ── FORMATTED DATE STRINGS ────────────────────────────
+
+        TO_CHAR(date_day, 'YYYY-MM-DD')                 AS date_string,
+        -- ISO 8601 date string
+        -- Example: "2024-03-15"
+        -- Useful for display and string comparisons
+
+        TO_CHAR(date_day, 'YYYY-MM')                    AS year_month,
+        -- Year and month combined
+        -- Example: "2024-03"
+        -- Useful for monthly aggregations
+
+        TO_CHAR(date_day, 'YYYY-Q')                     AS year_quarter,
+        -- Year and quarter combined
+        -- Example: "2024-1" for Q1 2024
+        -- Useful for quarterly aggregations
+
+        CONCAT('W', LPAD(WEEKOFYEAR(date_day)::VARCHAR, 2, '0'),
+               '-', YEAR(date_day))                     AS year_week,
+        -- Year and week combined
+        -- Example: "W11-2024" for week 11 of 2024
+        -- LPAD pads week number to 2 digits: W01, W02, ... W52
+
+        -- ── BOOLEAN FLAGS ─────────────────────────────────────
+
+        CASE
+            WHEN DAYOFWEEK(date_day) IN (0, 6)
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_weekend,
+        -- TRUE for Saturday (6) and Sunday (0)
+        -- FALSE for weekdays Monday-Friday
+        -- Stock markets are closed on weekends
+
+        CASE
+            WHEN DAYOFWEEK(date_day) NOT IN (0, 6)
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_weekday,
+        -- TRUE for Monday-Friday
+        -- FALSE for weekends
+        -- Most trading days are weekdays
+
+        CASE
+            WHEN DAYOFWEEK(date_day) NOT IN (0, 6)
+            -- Exclude weekends
+            AND NOT (
+                -- Exclude US market holidays
+                -- New Year's Day
+                (MONTH(date_day) = 1  AND DAYOFMONTH(date_day) = 1)
+                -- Martin Luther King Jr. Day (3rd Monday of January)
+                OR (MONTH(date_day) = 1  AND DAYOFWEEK(date_day) = 1
+                    AND DAYOFMONTH(date_day) BETWEEN 15 AND 21)
+                -- Presidents Day (3rd Monday of February)
+                OR (MONTH(date_day) = 2  AND DAYOFWEEK(date_day) = 1
+                    AND DAYOFMONTH(date_day) BETWEEN 15 AND 21)
+                -- Good Friday (approximate — Friday before Easter)
+                -- Independence Day
+                OR (MONTH(date_day) = 7  AND DAYOFMONTH(date_day) = 4)
+                -- Labor Day (1st Monday of September)
+                OR (MONTH(date_day) = 9  AND DAYOFWEEK(date_day) = 1
+                    AND DAYOFMONTH(date_day) BETWEEN 1 AND 7)
+                -- Thanksgiving (4th Thursday of November)
+                OR (MONTH(date_day) = 11 AND DAYOFWEEK(date_day) = 4
+                    AND DAYOFMONTH(date_day) BETWEEN 22 AND 28)
+                -- Christmas Day
+                OR (MONTH(date_day) = 12 AND DAYOFMONTH(date_day) = 25)
+            )
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_trading_day,
+        -- TRUE if US stock markets are open on this day
+        -- Excludes weekends and major US market holidays
+        -- Note: This is an approximation — some holidays fall
+        -- on different dates each year (e.g. Good Friday)
+        -- For production use a complete holiday calendar table
+
+        CASE
+            WHEN MONTH(date_day) IN (12, 1, 2)
+            THEN 'WINTER'
+            WHEN MONTH(date_day) IN (3, 4, 5)
+            THEN 'SPRING'
+            WHEN MONTH(date_day) IN (6, 7, 8)
+            THEN 'SUMMER'
+            ELSE 'FALL'
+        END                                             AS season,
+        -- Calendar season based on month
+        -- Used for seasonal analysis of stock performance
+        -- Some sectors show seasonal patterns (retail in winter, etc.)
+
+        -- ── RELATIVE DATE FLAGS ───────────────────────────────
+
+        CASE
+            WHEN date_day = CURRENT_DATE()
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_today,
+        -- TRUE only for today's date
+        -- Useful for filtering current day data
+
+        CASE
+            WHEN date_day = DATEADD(DAY, -1, CURRENT_DATE())
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_yesterday,
+        -- TRUE only for yesterday's date
+        -- Useful for daily comparison analysis
+
+        CASE
+            WHEN date_day >= DATEADD(DAY, -7, CURRENT_DATE())
+             AND date_day <= CURRENT_DATE()
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_last_7_days,
+        -- TRUE for dates within the last 7 days
+        -- Useful for weekly rolling analysis
+
+        CASE
+            WHEN date_day >= DATEADD(DAY, -30, CURRENT_DATE())
+             AND date_day <= CURRENT_DATE()
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_last_30_days,
+        -- TRUE for dates within the last 30 days
+        -- Useful for monthly rolling analysis
+
+        CASE
+            WHEN date_day > CURRENT_DATE()
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_future,
+        -- TRUE for dates in the future
+        -- Useful to filter out future dates from analysis
+
+        -- ── MONTH START AND END FLAGS ─────────────────────────
+
+        CASE
+            WHEN date_day = DATE_TRUNC('MONTH', date_day)
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_month_start,
+        -- TRUE for the first day of each month
+        -- DATE_TRUNC('MONTH') returns the first day of the month
+
+        CASE
+            WHEN date_day = LAST_DAY(date_day)
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_month_end,
+        -- TRUE for the last day of each month
+        -- LAST_DAY() returns the last day of the month
+        -- Handles months with 28, 29, 30, or 31 days automatically
+
+        -- ── QUARTER START AND END FLAGS ───────────────────────
+
+        CASE
+            WHEN date_day = DATE_TRUNC('QUARTER', date_day)
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_quarter_start,
+        -- TRUE for Jan 1, Apr 1, Jul 1, Oct 1
+        -- Useful for quarterly earnings analysis
+
+        CASE
+            WHEN date_day = DATEADD(
+                DAY, -1,
+                DATEADD(QUARTER, 1, DATE_TRUNC('QUARTER', date_day))
+            )
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_quarter_end
+        -- TRUE for Mar 31, Jun 30, Sep 30, Dec 31
+        -- DATEADD(QUARTER, 1, start) moves to next quarter start
+        -- DATEADD(DAY, -1, next_quarter_start) = last day of quarter
+
+    FROM date_spine
+    WHERE date_day <= '2030-12-31'
+    -- Cap at end of 2030 — no dates beyond our pipeline's horizon
+
+)
+
+SELECT * FROM final
+ORDER BY date_day
+-- Order by date for readability in Snowflake UI
+
+-- ############################################################################
+-- SAMPLE OUTPUT (a few rows):
+--
+-- date_day     : 2024-03-15
+-- year         : 2024
+-- quarter      : 1
+-- month_number : 3
+-- month_name   : March
+-- day_of_month : 15
+-- day_of_week  : 5
+-- day_name     : Friday
+-- week_of_year : 11
+-- day_of_year  : 75
+-- date_string  : 2024-03-15
+-- year_month   : 2024-03
+-- year_quarter : 2024-1
+-- year_week    : W11-2024
+-- is_weekend   : FALSE
+-- is_weekday   : TRUE
+-- is_trading_day: TRUE
+-- season       : SPRING
+-- is_today     : FALSE
+-- is_yesterday : FALSE
+-- is_last_7_days: FALSE
+-- is_last_30_days: FALSE
+-- is_future    : FALSE
+-- is_month_start: FALSE
+-- is_month_end : FALSE
+-- is_quarter_start: FALSE
+-- is_quarter_end: FALSE
+-- ############################################################################
+    )
+;
+[0m23:20:30.273643 [debug] [Thread-4 (]: On model.stockstream.stg_trades: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.stg_trades"} */
+create or replace   view STOCKSTREAM.STAGING.stg_trades
+  
+   as (
+    -- ############################################################################
+-- FILE: transformation/stockstream/models/staging/stg_trades.sql
+--
+-- PURPOSE:
+--   Cleans and types the raw OHLCV trade data from RAW.TRADES.
+--   This is the first transformation layer after raw ingestion.
+--
+-- SOURCE:
+--   RAW.TRADES — contains raw JSON loaded from S3
+--   Each row has a VARIANT column (raw_data) with the full JSON object
+--
+-- DESTINATION:
+--   STOCKSTREAM.STAGING.STG_TRADES
+--   Created automatically by dbt when you run: dbt run
+--
+-- WHAT THIS MODEL DOES:
+--   1. Extracts individual fields from the VARIANT raw_data column
+--   2. Casts each field to the correct data type
+--   3. Handles nulls with sensible defaults
+--   4. Renames fields to snake_case convention
+--   5. Adds derived fields (trade_date, is_bullish, price_range)
+--   6. Filters out records with null ticker or timestamp
+--
+-- MATERIALIZATION:
+--   view — defined in dbt_project.yml
+--   This model is a SQL view — no data is physically stored.
+--   Every time you query STG_TRADES, this SQL runs against RAW.TRADES.
+--   Fast to rebuild, always reflects the latest raw data.
+--
+-- HOW TO RUN THIS MODEL ONLY:
+--   cd transformation/stockstream
+--   dbt run --select stg_trades
+--
+-- HOW TO RUN ALL STAGING MODELS:
+--   dbt run --select staging
+--
+-- HOW TO RUN EVERYTHING:
+--   dbt run
+--
+-- HOW TO TEST THIS MODEL:
+--   dbt test --select stg_trades
+--
+-- EXPECTED OUTPUT:
+--   Created view STOCKSTREAM.STAGING.STG_TRADES
+-- ############################################################################
+
+
+-- ─────────────────────────────────────────────────────────────
+-- MODEL CONFIGURATION
+--
+-- This block overrides the default materialization set in
+-- dbt_project.yml for this specific model.
+-- We keep it as view here — lightweight, no storage cost.
+-- ─────────────────────────────────────────────────────────────
+
+
+
+
+-- ─────────────────────────────────────────────────────────────
+-- MAIN QUERY
+--
+-- Reads from RAW.TRADES and extracts typed fields
+-- from the raw_data VARIANT column.
+--
+-- Snowflake VARIANT extraction syntax:
+--   raw_data:field_name::TYPE
+--   raw_data = the VARIANT column
+--   :field_name = extract this key from the JSON
+--   ::TYPE = cast to this Snowflake data type
+--
+-- Example:
+--   raw_data:ticker::VARCHAR  extracts "ticker" key as string
+--   raw_data:open::FLOAT      extracts "open" key as float
+-- ─────────────────────────────────────────────────────────────
+
+WITH raw_trades AS (
+
+    SELECT
+        raw_data,
+        -- The full JSON object from S3
+        -- Example: {"ticker":"AAPL","open":189.45,"high":190.12,...}
+
+        source_file,
+        -- S3 file path this record came from
+        -- Example: raw/trades/AAPL/2024-03-15.json
+
+        loaded_at
+        -- When this record was loaded into Snowflake RAW layer
+
+    FROM STOCKSTREAM.RAW.trades
+    -- STOCKSTREAM.RAW.trades is a dbt reference to RAW.TRADES
+    -- 'raw' = source name defined in sources.yml (we create this next)
+    -- 'trades' = table name inside that source
+    -- dbt resolves this to: STOCKSTREAM.RAW.TRADES
+    -- Using source() instead of hardcoding the table name allows
+    -- dbt to track lineage and run source freshness checks
+
+),
+
+cleaned AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        raw_data:ticker::VARCHAR                        AS ticker,
+        -- Stock symbol extracted from JSON
+        -- Example: "AAPL", "GOOGL", "MSFT"
+        -- VARCHAR allows any string length
+
+        -- ── TIMESTAMPS ────────────────────────────────────────
+
+        raw_data:timestamp::TIMESTAMP_TZ                AS candle_timestamp,
+        -- When this candle opened — the market timestamp
+        -- TIMESTAMP_TZ preserves timezone information
+        -- Example: 2024-03-15T14:30:00+00:00
+
+        raw_data:ingestion_timestamp::TIMESTAMP_TZ      AS ingestion_timestamp,
+        -- When our FastAPI fetched this data from yFinance
+        -- Different from candle_timestamp — this is our pipeline time
+
+        TRY_TO_DATE(
+            raw_data:timestamp::VARCHAR, 'YYYY-MM-DD"T"HH24:MI:SS'
+        )                                               AS trade_date,
+        -- Extracts just the date part from the candle timestamp
+        -- Used for daily aggregations in fct and mart models
+        -- TRY_TO_DATE returns NULL instead of error on bad input
+        -- Example: 2024-03-15T14:30:00+00:00 → 2024-03-15
+
+        -- ── PRICE DATA ────────────────────────────────────────
+
+        raw_data:open::FLOAT                            AS open,
+        -- Opening price at the start of the candle interval
+        -- FLOAT allows decimal precision for stock prices
+
+        raw_data:high::FLOAT                            AS high,
+        -- Highest price reached during the candle interval
+
+        raw_data:low::FLOAT                             AS low,
+        -- Lowest price reached during the candle interval
+
+        raw_data:close::FLOAT                           AS close,
+        -- Closing price at the end of the candle interval
+        -- This is the most referenced price in analysis
+
+        raw_data:volume::INTEGER                        AS volume,
+        -- Total shares traded during the candle interval
+        -- INTEGER because shares are always whole numbers
+
+        -- ── DERIVED FIELDS ────────────────────────────────────
+        -- Fields computed from raw data — not in the original JSON
+        -- These add analytical value without extra API calls
+
+        CASE
+            WHEN raw_data:close::FLOAT > raw_data:open::FLOAT
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_bullish,
+        -- TRUE if the candle closed higher than it opened
+        -- A bullish candle = buyers won during this interval
+        -- A bearish candle = sellers won during this interval
+        -- Used in mart models for momentum analysis
+
+        ROUND(
+            raw_data:high::FLOAT - raw_data:low::FLOAT,
+            4
+        )                                               AS price_range,
+        -- High minus Low = the price range of this candle
+        -- Measures volatility within the interval
+        -- Wide range = high volatility
+        -- Narrow range = low volatility, consolidation
+
+        ROUND(
+            (raw_data:close::FLOAT - raw_data:open::FLOAT)
+            / NULLIF(raw_data:open::FLOAT, 0) * 100,
+            4
+        )                                               AS candle_return_pct,
+        -- Percentage return within this single candle
+        -- Formula: (close - open) / open * 100
+        -- NULLIF(open, 0) prevents division by zero
+        -- Example: open=189.45, close=190.12
+        --          return = (190.12 - 189.45) / 189.45 * 100 = 0.35%
+        -- Positive = bullish candle
+        -- Negative = bearish candle
+
+        ROUND(
+            (raw_data:high::FLOAT + raw_data:low::FLOAT + raw_data:close::FLOAT)
+            / 3,
+            4
+        )                                               AS typical_price,
+        -- Typical Price = (High + Low + Close) / 3
+        -- A common approximation for the average price of a candle
+        -- Used in technical indicators like VWAP approximation
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        source_file,
+        -- S3 file path for data lineage tracking
+        -- Allows tracing any row back to its source file
+
+        loaded_at
+        -- When this record entered the RAW layer
+        -- Useful for monitoring pipeline freshness
+
+    FROM raw_trades
+
+),
+
+filtered AS (
+
+    SELECT *
+    FROM cleaned
+    WHERE
+        ticker IS NOT NULL
+        -- Remove records where ticker could not be extracted
+        -- This should never happen but defensive filtering is good practice
+
+        AND candle_timestamp IS NOT NULL
+        -- Remove records with no timestamp
+        -- A trade record without a timestamp is not useful
+
+        AND open IS NOT NULL
+        AND close IS NOT NULL
+        -- Remove records missing price data
+        -- Incomplete OHLCV records cannot be used in analysis
+
+        AND volume IS NOT NULL
+        AND volume >= 0
+        -- Remove records with null or negative volume
+        -- Negative volume is physically impossible
+
+)
+
+SELECT * FROM filtered
+-- Final output — cleaned, typed, filtered trade records
+-- This view is the foundation for fct_trades and mart models
+
+
+-- ############################################################################
+-- SAMPLE OUTPUT (what a row looks like after transformation):
+--
+-- ticker            : AAPL
+-- candle_timestamp  : 2024-03-15 14:30:00.000 +0000
+-- ingestion_timestamp: 2024-03-15 14:32:11.123 +0000
+-- trade_date        : 2024-03-15
+-- open              : 189.45
+-- high              : 190.12
+-- low               : 188.90
+-- close             : 189.87
+-- volume            : 2300000
+-- is_bullish        : TRUE
+-- price_range       : 1.22
+-- candle_return_pct : 0.2216
+-- typical_price     : 189.6300
+-- source_file       : raw/trades/AAPL/2024-03-15.json
+-- loaded_at         : 2024-03-15 14:32:11.123
+-- ############################################################################
+  );
+[0m23:20:30.528629 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.254 seconds
+[0m23:20:30.551466 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122e43490>]}
+[0m23:20:30.552155 [info ] [Thread-2 (]: 2 of 10 OK created sql view model STAGING.stg_fundamentals ..................... [[32mSUCCESS 1[0m in 0.40s]
+[0m23:20:30.552664 [debug] [Thread-2 (]: Finished running node model.stockstream.stg_fundamentals
+[0m23:20:30.553189 [debug] [Thread-2 (]: Began running node model.stockstream.dim_ticker
+[0m23:20:30.553664 [info ] [Thread-2 (]: 5 of 10 START sql table model DIM.dim_ticker ................................... [RUN]
+[0m23:20:30.554091 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.stockstream.stg_fundamentals, now model.stockstream.dim_ticker)
+[0m23:20:30.554409 [debug] [Thread-2 (]: Began compiling node model.stockstream.dim_ticker
+[0m23:20:30.558293 [debug] [Thread-2 (]: Writing injected SQL for node "model.stockstream.dim_ticker"
+[0m23:20:30.559175 [debug] [Thread-2 (]: Began executing node model.stockstream.dim_ticker
+[0m23:20:30.561557 [debug] [Thread-2 (]: Writing runtime sql for node "model.stockstream.dim_ticker"
+[0m23:20:30.564172 [debug] [Thread-2 (]: Using snowflake connection "model.stockstream.dim_ticker"
+[0m23:20:30.564919 [debug] [Thread-2 (]: On model.stockstream.dim_ticker: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.dim_ticker"} */
+create or replace transient table STOCKSTREAM.DIM.dim_ticker
+    
+
+    
+    as (-- ############################################################################
+-- FILE: transformation/stockstream/models/dim/dim_ticker.sql
+--
+-- PURPOSE:
+--   Creates a dimension table with one row per stock ticker.
+--   Contains company descriptive information that changes slowly.
+--   Used by FCT and MART models to enrich trade and quote data.
+--
+-- SOURCE:
+--   STAGING.STG_FUNDAMENTALS — cleaned fundamentals data
+--
+-- DESTINATION:
+--   STOCKSTREAM.DIM.DIM_TICKER
+--
+-- WHAT IS A DIMENSION TABLE:
+--   A dimension table stores descriptive attributes about an entity.
+--   In this case the entity is a stock ticker.
+--   It answers questions like:
+--     "What sector is AAPL in?"
+--     "What is GOOGL's market cap category?"
+--     "Does TSLA pay a dividend?"
+--   FCT tables reference DIM_TICKER via the ticker column.
+--   This avoids repeating company info in every FCT row.
+--
+-- SLOWLY CHANGING DIMENSION:
+--   Company info changes slowly — sector rarely changes,
+--   market cap category might change quarterly.
+--   We use the LATEST snapshot per ticker (MAX ingestion_timestamp).
+--   This gives us the most current company information.
+--
+-- MATERIALIZATION:
+--   table — physical table, data stored in Snowflake
+--   Rebuilt completely on every dbt run.
+--   Small table (one row per ticker) — fast to rebuild.
+--
+-- HOW TO RUN:
+--   dbt run --select dim_ticker
+--
+-- HOW TO TEST:
+--   dbt test --select dim_ticker
+-- ############################################################################
+
+
+
+
+
+WITH latest_fundamentals AS (
+
+    SELECT
+        ticker,
+        company_name,
+        sector,
+        industry,
+        market_cap,
+        pe_ratio,
+        forward_pe,
+        eps,
+        dividend_yield,
+        fifty_two_week_high,
+        fifty_two_week_low,
+        market_cap_category,
+        pe_category,
+        has_dividend,
+        fifty_two_week_range,
+        fifty_two_week_range_pct,
+        ingestion_timestamp,
+        snapshot_date,
+
+        ROW_NUMBER() OVER (
+            PARTITION BY ticker
+            ORDER BY ingestion_timestamp DESC
+        ) AS row_num
+        -- ROW_NUMBER() assigns 1 to the most recent row per ticker.
+        -- PARTITION BY ticker = restart numbering for each ticker.
+        -- ORDER BY ingestion_timestamp DESC = most recent gets 1.
+        --
+        -- Why we need this:
+        -- STG_FUNDAMENTALS has one row per snapshot per ticker.
+        -- If we ran the producer 5 times today, AAPL has 5 rows.
+        -- We only want the LATEST row for DIM_TICKER.
+        -- Filtering row_num = 1 gives us exactly that.
+
+    FROM STOCKSTREAM.STAGING.stg_fundamentals
+    -- STOCKSTREAM.STAGING.stg_fundamentals is a dbt reference to STG_FUNDAMENTALS
+    -- ref() tells dbt this model depends on stg_fundamentals
+    -- dbt uses this to build the DAG (execution order)
+    -- dbt will always run stg_fundamentals BEFORE dim_ticker
+
+),
+
+deduplicated AS (
+
+    SELECT
+        ticker,
+        company_name,
+        sector,
+        industry,
+        market_cap,
+        pe_ratio,
+        forward_pe,
+        eps,
+        dividend_yield,
+        fifty_two_week_high,
+        fifty_two_week_low,
+        market_cap_category,
+        pe_category,
+        has_dividend,
+        fifty_two_week_range,
+        fifty_two_week_range_pct,
+        ingestion_timestamp         AS last_updated_at,
+        -- Rename to clarify this is the last time we updated this row
+        snapshot_date               AS last_snapshot_date
+        -- The date of the most recent fundamentals snapshot
+
+    FROM latest_fundamentals
+    WHERE row_num = 1
+    -- Keep only the most recent row per ticker
+    -- row_num = 1 = the row with the latest ingestion_timestamp
+
+),
+
+final AS (
+
+    SELECT
+
+        -- ── SURROGATE KEY ─────────────────────────────────────
+        -- A surrogate key is a unique identifier generated by dbt.
+        -- It is used to join DIM_TICKER with FCT tables.
+        -- We use ticker directly as the natural key here since
+        -- tickers are already unique and stable identifiers.
+
+        ticker,
+        -- Primary identifier for this dimension
+        -- All FCT tables join to DIM_TICKER on this column
+        -- Example: "AAPL", "GOOGL", "MSFT"
+
+        -- ── COMPANY INFO ──────────────────────────────────────
+
+        company_name,
+        -- Full legal company name
+        -- Example: "Apple Inc.", "Alphabet Inc."
+
+        sector,
+        -- Broad economic sector
+        -- Example: "Technology", "Healthcare", "Financial Services"
+        -- "Unknown" if not available
+
+        industry,
+        -- Specific industry within sector
+        -- Example: "Consumer Electronics", "Software—Application"
+        -- "Unknown" if not available
+
+        -- ── VALUATION METRICS ─────────────────────────────────
+
+        market_cap,
+        -- Total market value in USD
+        -- Example: 2950000000000.0 for Apple
+
+        pe_ratio,
+        -- Trailing Price-to-Earnings ratio
+        -- NULL for companies with negative earnings
+
+        forward_pe,
+        -- Forward PE based on projected earnings
+
+        eps,
+        -- Earnings Per Share trailing 12 months
+
+        dividend_yield,
+        -- Annual dividend yield as fraction
+        -- NULL for non-dividend paying stocks
+
+        -- ── 52-WEEK RANGE ─────────────────────────────────────
+
+        fifty_two_week_high,
+        -- Highest price in last 52 weeks
+
+        fifty_two_week_low,
+        -- Lowest price in last 52 weeks
+
+        fifty_two_week_range,
+        -- High minus Low in dollars
+
+        fifty_two_week_range_pct,
+        -- Range as percentage of 52-week low
+
+        -- ── CLASSIFICATION FLAGS ──────────────────────────────
+
+        market_cap_category,
+        -- MEGA_CAP / LARGE_CAP / MID_CAP / SMALL_CAP / MICRO_CAP
+        -- Used for size-based segmentation in mart models
+
+        pe_category,
+        -- VALUE / FAIR_VALUE / GROWTH / EXPENSIVE / NO_PE
+        -- Used for valuation-based segmentation in mart models
+
+        has_dividend,
+        -- TRUE if company pays a dividend
+        -- Used to segment income vs growth stocks
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        last_updated_at,
+        -- When the most recent fundamentals snapshot was taken
+        -- Tells you how fresh the data in this row is
+
+        last_snapshot_date,
+        -- Date of the most recent snapshot
+        -- Used to identify stale data
+
+        CURRENT_TIMESTAMP()         AS dbt_updated_at
+        -- When dbt last rebuilt this table
+        -- Different from last_updated_at:
+        --   last_updated_at = when yFinance data was fetched
+        --   dbt_updated_at  = when dbt ran and wrote this row
+
+    FROM deduplicated
+
+)
+
+SELECT * FROM final
+
+-- ############################################################################
+-- SAMPLE OUTPUT (one row per ticker):
+--
+-- ticker                 : AAPL
+-- company_name           : Apple Inc.
+-- sector                 : Technology
+-- industry               : Consumer Electronics
+-- market_cap             : 2950000000000.0
+-- pe_ratio               : 28.5
+-- forward_pe             : 25.2
+-- eps                    : 6.43
+-- dividend_yield         : 0.0052
+-- fifty_two_week_high    : 198.23
+-- fifty_two_week_low     : 124.17
+-- fifty_two_week_range   : 74.06
+-- fifty_two_week_range_pct: 59.72
+-- market_cap_category    : MEGA_CAP
+-- pe_category            : GROWTH
+-- has_dividend           : TRUE
+-- last_updated_at        : 2024-03-15 14:32:11.123 +0000
+-- last_snapshot_date     : 2024-03-15
+-- dbt_updated_at         : 2024-03-15 15:00:00.000
+-- ############################################################################
+    )
+;
+[0m23:20:30.569312 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 0.294 seconds
+[0m23:20:30.570866 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122cf1350>]}
+[0m23:20:30.571322 [info ] [Thread-4 (]: 4 of 10 OK created sql view model STAGING.stg_trades ........................... [[32mSUCCESS 1[0m in 0.42s]
+[0m23:20:30.571710 [debug] [Thread-4 (]: Finished running node model.stockstream.stg_trades
+[0m23:20:30.575183 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 0.304 seconds
+[0m23:20:30.576534 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122ea4690>]}
+[0m23:20:30.576958 [info ] [Thread-3 (]: 3 of 10 OK created sql view model STAGING.stg_quotes ........................... [[32mSUCCESS 1[0m in 0.43s]
+[0m23:20:30.577313 [debug] [Thread-3 (]: Finished running node model.stockstream.stg_quotes
+[0m23:20:31.862953 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 1.588 seconds
+[0m23:20:31.867586 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122d3c590>]}
+[0m23:20:31.868819 [info ] [Thread-1 (]: 1 of 10 OK created sql table model DIM.dim_date ................................ [[32mSUCCESS 1[0m in 1.72s]
+[0m23:20:31.870377 [debug] [Thread-1 (]: Finished running node model.stockstream.dim_date
+[0m23:20:32.066236 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.499 seconds
+[0m23:20:32.070964 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1230513d0>]}
+[0m23:20:32.071919 [info ] [Thread-2 (]: 5 of 10 OK created sql table model DIM.dim_ticker .............................. [[32mSUCCESS 1[0m in 1.52s]
+[0m23:20:32.072681 [debug] [Thread-2 (]: Finished running node model.stockstream.dim_ticker
+[0m23:20:32.073733 [debug] [Thread-4 (]: Began running node model.stockstream.fct_quotes
+[0m23:20:32.074359 [debug] [Thread-3 (]: Began running node model.stockstream.fct_trades
+[0m23:20:32.074986 [info ] [Thread-4 (]: 6 of 10 START sql table model FCT.fct_quotes ................................... [RUN]
+[0m23:20:32.075613 [info ] [Thread-3 (]: 7 of 10 START sql table model FCT.fct_trades ................................... [RUN]
+[0m23:20:32.076194 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.stockstream.stg_trades, now model.stockstream.fct_quotes)
+[0m23:20:32.076718 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.stockstream.stg_quotes, now model.stockstream.fct_trades)
+[0m23:20:32.077205 [debug] [Thread-4 (]: Began compiling node model.stockstream.fct_quotes
+[0m23:20:32.077653 [debug] [Thread-3 (]: Began compiling node model.stockstream.fct_trades
+[0m23:20:32.084480 [debug] [Thread-4 (]: Writing injected SQL for node "model.stockstream.fct_quotes"
+[0m23:20:32.090988 [debug] [Thread-3 (]: Writing injected SQL for node "model.stockstream.fct_trades"
+[0m23:20:32.092566 [debug] [Thread-3 (]: Began executing node model.stockstream.fct_trades
+[0m23:20:32.093013 [debug] [Thread-4 (]: Began executing node model.stockstream.fct_quotes
+[0m23:20:32.095758 [debug] [Thread-3 (]: Writing runtime sql for node "model.stockstream.fct_trades"
+[0m23:20:32.098220 [debug] [Thread-4 (]: Writing runtime sql for node "model.stockstream.fct_quotes"
+[0m23:20:32.103647 [debug] [Thread-4 (]: Using snowflake connection "model.stockstream.fct_quotes"
+[0m23:20:32.105934 [debug] [Thread-3 (]: Using snowflake connection "model.stockstream.fct_trades"
+[0m23:20:32.106762 [debug] [Thread-4 (]: On model.stockstream.fct_quotes: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.fct_quotes"} */
+create or replace transient table STOCKSTREAM.FCT.fct_quotes
+    
+
+    
+    as (-- ############################################################################
+-- FILE: transformation/stockstream/models/fct/fct_quotes.sql
+--
+-- PURPOSE:
+--   Creates the fact table for real-time quote snapshots.
+--   Joins STG_QUOTES with DIM_TICKER and DIM_DATE to produce
+--   a fully enriched, analytically ready quotes fact table.
+--
+-- SOURCE:
+--   STAGING.STG_QUOTES       cleaned quote snapshots
+--   DIM.DIM_TICKER            company info per ticker
+--   DIM.DIM_DATE              calendar attributes per date
+--
+-- DESTINATION:
+--   STOCKSTREAM.FCT.FCT_QUOTES
+--
+-- DIFFERENCE FROM FCT_TRADES:
+--   FCT_TRADES  one row per candle (390 rows per ticker per day)
+--               historical price history
+--               OHLCV data
+--
+--   FCT_QUOTES  one row per quote snapshot (fewer rows)
+--               current market state at a point in time
+--               bid, ask, spread, daily change
+--
+-- GRAIN:
+--   One row per ticker per ingestion_timestamp.
+--   Each row = one quote snapshot captured by our producer.
+--
+-- MATERIALIZATION:
+--   table — physical table, data stored in Snowflake
+--
+-- HOW TO RUN:
+--   dbt run --select fct_quotes
+--
+-- HOW TO TEST:
+--   dbt test --select fct_quotes
+-- ############################################################################
+
+
+
+
+
+WITH quotes AS (
+
+    SELECT *
+    FROM STOCKSTREAM.STAGING.stg_quotes
+    -- References STAGING.STG_QUOTES
+    -- dbt runs stg_quotes before fct_quotes automatically
+
+),
+
+tickers AS (
+
+    SELECT *
+    FROM STOCKSTREAM.DIM.dim_ticker
+    -- References DIM.DIM_TICKER
+
+),
+
+dates AS (
+
+    SELECT *
+    FROM STOCKSTREAM.DIM.dim_date
+    -- References DIM.DIM_DATE
+
+),
+
+joined AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        q.ticker,
+        -- Stock symbol
+        -- Example: "AAPL"
+
+        q.ingestion_timestamp,
+        -- Exact moment this quote snapshot was captured
+        -- This is the grain of FCT_QUOTES
+        -- Each producer poll creates one snapshot per ticker
+
+        q.quote_date,
+        -- Date portion of ingestion_timestamp
+        -- Used to join with DIM_DATE
+
+        -- ── PRICE FACTS ───────────────────────────────────────
+
+        q.current_price,
+        -- Most recent traded price at snapshot time
+
+        q.previous_close,
+        -- Yesterday's official closing price
+
+        q.bid,
+        -- Best buy offer at snapshot time
+        -- 0.0 outside market hours
+
+        q.ask,
+        -- Best sell offer at snapshot time
+        -- 0.0 outside market hours
+
+        q.bid_size,
+        -- Shares available at bid price
+        -- NULL if not reported
+
+        q.ask_size,
+        -- Shares available at ask price
+        -- NULL if not reported
+
+        -- ── MARKET STATE ──────────────────────────────────────
+
+        q.market_state,
+        -- REGULAR / PRE / POST / CLOSED / UNKNOWN
+
+        q.is_market_open,
+        -- TRUE only during REGULAR trading hours
+
+        -- ── DERIVED METRICS ───────────────────────────────────
+
+        q.spread,
+        -- ask - bid in dollars
+
+        q.spread_pct,
+        -- spread / current_price * 100
+
+        q.daily_change_pct,
+        -- (current_price - previous_close) / previous_close * 100
+
+        q.daily_change_abs,
+        -- current_price - previous_close in dollars
+
+        q.price_direction,
+        -- UP / DOWN / FLAT
+
+        -- ── ADDITIONAL COMPUTED METRICS ───────────────────────
+
+        ROUND(
+            CASE
+                WHEN q.previous_close > 0
+                THEN ABS(q.daily_change_pct)
+                ELSE NULL
+            END,
+            4
+        )                                               AS abs_daily_change_pct,
+        -- Absolute value of daily change percentage
+        -- Used for volatility analysis regardless of direction
+        -- Example: -2.5% and +2.5% both show as 2.5%
+        -- Useful for identifying high-volatility days
+
+        CASE
+            WHEN q.current_price > 0
+                 AND q.bid > 0
+                 AND q.ask > 0
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS has_active_market,
+        -- TRUE when we have valid price, bid, and ask
+        -- FALSE outside market hours or for illiquid stocks
+        -- Used to filter snapshots with meaningful market data
+
+        ROUND(
+            (q.bid + q.ask) / NULLIF(2, 0),
+            4
+        )                                               AS mid_price,
+        -- Midpoint between bid and ask
+        -- More accurate than current_price for illiquid stocks
+        -- Formula: (bid + ask) / 2
+        -- Example: bid=189.40, ask=189.50 → mid=189.45
+
+        -- ── COMPANY DIMENSION ATTRIBUTES ──────────────────────
+
+        tk.company_name,
+        tk.sector,
+        tk.industry,
+        tk.market_cap_category,
+        tk.pe_category,
+        tk.has_dividend,
+        tk.fifty_two_week_high,
+        tk.fifty_two_week_low,
+
+        -- ── DISTANCE FROM 52-WEEK RANGE ───────────────────────
+
+        ROUND(
+            CASE
+                WHEN tk.fifty_two_week_high > 0
+                THEN (
+                    tk.fifty_two_week_high - q.current_price
+                ) / tk.fifty_two_week_high * 100
+                ELSE NULL
+            END,
+            2
+        )                                               AS pct_below_52w_high,
+        -- How far current price is below the 52-week high
+        -- Formula: (52w_high - current_price) / 52w_high * 100
+        -- 0% = trading at 52-week high
+        -- 50% = trading at half of 52-week high (big drawdown)
+        -- Negative = above 52-week high (new high being set)
+
+        ROUND(
+            CASE
+                WHEN tk.fifty_two_week_low > 0
+                THEN (
+                    q.current_price - tk.fifty_two_week_low
+                ) / tk.fifty_two_week_low * 100
+                ELSE NULL
+            END,
+            2
+        )                                               AS pct_above_52w_low,
+        -- How far current price is above the 52-week low
+        -- Formula: (current_price - 52w_low) / 52w_low * 100
+        -- 0% = trading at 52-week low (very depressed)
+        -- 100% = trading at double the 52-week low (strong recovery)
+
+        -- ── DATE DIMENSION ATTRIBUTES ─────────────────────────
+
+        d.year,
+        d.quarter,
+        d.month_number,
+        d.month_name,
+        d.day_of_week,
+        d.day_name,
+        d.year_month,
+        d.year_quarter,
+        d.is_weekend,
+        d.is_trading_day,
+        d.season,
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        q.source_file,
+        q.loaded_at,
+        CURRENT_TIMESTAMP()                             AS dbt_updated_at
+
+    FROM quotes q
+
+    LEFT JOIN tickers tk
+        ON q.ticker = tk.ticker
+        -- LEFT JOIN preserves all quote records
+        -- even if ticker has no DIM_TICKER entry
+
+    LEFT JOIN dates d
+        ON q.quote_date = d.date_day
+        -- LEFT JOIN preserves all quote records
+        -- even if date has no DIM_DATE entry
+
+)
+
+SELECT * FROM joined
+
+-- ############################################################################
+-- SAMPLE OUTPUT (one row):
+--
+-- ticker              : AAPL
+-- ingestion_timestamp : 2024-03-15 14:32:11.123 +0000
+-- quote_date          : 2024-03-15
+-- current_price       : 189.45
+-- previous_close      : 187.23
+-- bid                 : 189.40
+-- ask                 : 189.50
+-- bid_size            : 500
+-- ask_size            : 300
+-- market_state        : REGULAR
+-- is_market_open      : TRUE
+-- spread              : 0.1000
+-- spread_pct          : 0.0528
+-- daily_change_pct    : 1.1859
+-- daily_change_abs    : 2.2200
+-- price_direction     : UP
+-- abs_daily_change_pct: 1.1859
+-- has_active_market   : TRUE
+-- mid_price           : 189.4500
+-- company_name        : Apple Inc.
+-- sector              : Technology
+-- market_cap_category : MEGA_CAP
+-- pe_category         : GROWTH
+-- has_dividend        : TRUE
+-- fifty_two_week_high : 198.23
+-- fifty_two_week_low  : 124.17
+-- pct_below_52w_high  : 4.43
+-- pct_above_52w_low   : 52.67
+-- year                : 2024
+-- quarter             : 1
+-- month_name          : March
+-- day_name            : Friday
+-- is_trading_day      : TRUE
+-- season              : SPRING
+-- dbt_updated_at      : 2024-03-15 15:00:00.000
+-- ############################################################################
+    )
+;
+[0m23:20:32.107915 [debug] [Thread-3 (]: On model.stockstream.fct_trades: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.fct_trades"} */
+create or replace transient table STOCKSTREAM.FCT.fct_trades
+    
+
+    
+    as (-- ############################################################################
+-- FILE: transformation/stockstream/models/fct/fct_trades.sql
+--
+-- PURPOSE:
+--   Creates the core fact table for OHLCV trade data.
+--   Joins STG_TRADES with DIM_TICKER and DIM_DATE to produce
+--   a fully enriched, analytically ready trades fact table.
+--
+-- SOURCE:
+--   STAGING.STG_TRADES       cleaned OHLCV records
+--   DIM.DIM_TICKER            company info per ticker
+--   DIM.DIM_DATE              calendar attributes per date
+--
+-- DESTINATION:
+--   STOCKSTREAM.FCT.FCT_TRADES
+--
+-- WHAT IS A FACT TABLE:
+--   A fact table stores measurable events — things that happened.
+--   In this case each row = one OHLCV candle for one ticker.
+--   Facts are numeric measurements: open, high, low, close, volume.
+--   Dimensions provide context: what company, what day of week, etc.
+--
+--   Without fact table:
+--     You query STG_TRADES and JOIN DIM tables every time.
+--     Repetitive, slow, easy to make mistakes.
+--
+--   With fact table:
+--     Pre-joined, pre-enriched, ready for analysis.
+--     MART models just query FCT_TRADES — no joins needed.
+--
+-- GRAIN:
+--   One row per ticker per candle timestamp.
+--   Grain = the most granular level of detail in this table.
+--   Example: AAPL at 2024-03-15 14:30:00 = one row.
+--
+-- MATERIALIZATION:
+--   table — physical table, data stored in Snowflake.
+--   Rebuilt completely on every dbt run.
+--   In production switch to incremental to avoid full rebuilds.
+--
+-- HOW TO RUN:
+--   dbt run --select fct_trades
+--
+-- HOW TO TEST:
+--   dbt test --select fct_trades
+-- ############################################################################
+
+
+
+
+
+WITH trades AS (
+
+    SELECT *
+    FROM STOCKSTREAM.STAGING.stg_trades
+    -- References STAGING.STG_TRADES
+    -- dbt knows to run stg_trades before fct_trades
+
+),
+
+tickers AS (
+
+    SELECT *
+    FROM STOCKSTREAM.DIM.dim_ticker
+    -- References DIM.DIM_TICKER
+    -- dbt knows to run dim_ticker before fct_trades
+
+),
+
+dates AS (
+
+    SELECT *
+    FROM STOCKSTREAM.DIM.dim_date
+    -- References DIM.DIM_DATE
+    -- dbt knows to run dim_date before fct_trades
+
+),
+
+joined AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        t.ticker,
+        -- Stock symbol
+        -- Example: "AAPL"
+
+        t.candle_timestamp,
+        -- Exact timestamp when this candle opened
+        -- Example: 2024-03-15 14:30:00 +0000
+
+        t.trade_date,
+        -- Date portion of candle_timestamp
+        -- Used to join with DIM_DATE
+
+        -- ── PRICE FACTS ───────────────────────────────────────
+
+        t.open,
+        -- Opening price at start of candle interval
+
+        t.high,
+        -- Highest price during candle interval
+
+        t.low,
+        -- Lowest price during candle interval
+
+        t.close,
+        -- Closing price at end of candle interval
+
+        t.volume,
+        -- Shares traded during candle interval
+
+        -- ── DERIVED PRICE METRICS ─────────────────────────────
+
+        t.is_bullish,
+        -- TRUE if close > open
+
+        t.price_range,
+        -- high - low
+
+        t.candle_return_pct,
+        -- (close - open) / open * 100
+
+        t.typical_price,
+        -- (high + low + close) / 3
+
+        -- ── COMPANY DIMENSION ATTRIBUTES ──────────────────────
+        -- Brought in from DIM_TICKER via LEFT JOIN
+        -- These enrich each trade record with company context
+
+        tk.company_name,
+        -- Full company name
+        -- Example: "Apple Inc."
+
+        tk.sector,
+        -- Broad sector
+        -- Example: "Technology"
+
+        tk.industry,
+        -- Specific industry
+        -- Example: "Consumer Electronics"
+
+        tk.market_cap_category,
+        -- MEGA_CAP / LARGE_CAP / MID_CAP / SMALL_CAP / MICRO_CAP
+
+        tk.pe_category,
+        -- VALUE / FAIR_VALUE / GROWTH / EXPENSIVE / NO_PE
+
+        tk.has_dividend,
+        -- TRUE if company pays dividend
+
+        -- ── DATE DIMENSION ATTRIBUTES ─────────────────────────
+        -- Brought in from DIM_DATE via LEFT JOIN
+        -- These enrich each trade record with calendar context
+
+        d.year,
+        -- 4-digit year: 2024
+
+        d.quarter,
+        -- Quarter: 1, 2, 3, 4
+
+        d.month_number,
+        -- Month: 1-12
+
+        d.month_name,
+        -- "January", "February", etc.
+
+        d.day_of_week,
+        -- 0=Sunday, 1=Monday, ..., 6=Saturday
+
+        d.day_name,
+        -- "Monday", "Tuesday", etc.
+
+        d.week_of_year,
+        -- Week number: 1-53
+
+        d.year_month,
+        -- "2024-03" for monthly aggregations
+
+        d.year_quarter,
+        -- "2024-1" for quarterly aggregations
+
+        d.is_weekend,
+        -- TRUE for Saturday and Sunday
+
+        d.is_trading_day,
+        -- TRUE if US markets were open
+
+        d.season,
+        -- WINTER / SPRING / SUMMER / FALL
+
+        -- ── ADDITIONAL COMPUTED METRICS ───────────────────────
+        -- Metrics that require both trade data and dimension context
+
+        ROUND(
+            t.volume * t.typical_price,
+            2
+        )                                               AS dollar_volume,
+        -- Dollar Volume = volume × typical_price
+        -- Measures the total dollar value of shares traded
+        -- More meaningful than raw volume for cross-stock comparison
+        -- Example: 2,300,000 shares × $189.63 = $436,149,000
+        -- High dollar volume = highly liquid, active trading day
+
+        ROUND(
+            t.high - t.low,
+            4
+        ) / NULLIF(t.close, 0) * 100                   AS volatility_pct,
+        -- Intraday volatility as percentage of closing price
+        -- Formula: (high - low) / close * 100
+        -- Example: high=190.12, low=188.90, close=189.87
+        --          volatility = 1.22 / 189.87 * 100 = 0.643%
+        -- High volatility_pct = big price swings during this candle
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        t.source_file,
+        -- S3 file this record came from
+
+        t.loaded_at,
+        -- When record entered RAW layer
+
+        t.ingestion_timestamp,
+        -- When FastAPI fetched this from yFinance
+
+        CURRENT_TIMESTAMP()                             AS dbt_updated_at
+        -- When dbt last updated this row
+
+    FROM trades t
+
+    LEFT JOIN tickers tk
+        ON t.ticker = tk.ticker
+        -- LEFT JOIN preserves all trade records
+        -- even if a ticker has no entry in DIM_TICKER
+        -- This happens if fundamentals were never fetched for a ticker
+
+    LEFT JOIN dates d
+        ON t.trade_date = d.date_day
+        -- LEFT JOIN preserves all trade records
+        -- even if trade_date has no entry in DIM_DATE
+        -- This should not happen since DIM_DATE covers 2020-2030
+
+)
+
+SELECT * FROM joined
+
+-- ############################################################################
+-- SAMPLE OUTPUT (one row):
+--
+-- ticker              : AAPL
+-- candle_timestamp    : 2024-03-15 14:30:00.000 +0000
+-- trade_date          : 2024-03-15
+-- open                : 189.45
+-- high                : 190.12
+-- low                 : 188.90
+-- close               : 189.87
+-- volume              : 2300000
+-- is_bullish          : TRUE
+-- price_range         : 1.22
+-- candle_return_pct   : 0.2216
+-- typical_price       : 189.6300
+-- company_name        : Apple Inc.
+-- sector              : Technology
+-- industry            : Consumer Electronics
+-- market_cap_category : MEGA_CAP
+-- pe_category         : GROWTH
+-- has_dividend        : TRUE
+-- year                : 2024
+-- quarter             : 1
+-- month_number        : 3
+-- month_name          : March
+-- day_of_week         : 5
+-- day_name            : Friday
+-- week_of_year        : 11
+-- year_month          : 2024-03
+-- year_quarter        : 2024-1
+-- is_weekend          : FALSE
+-- is_trading_day      : TRUE
+-- season              : SPRING
+-- dollar_volume       : 436149000.00
+-- volatility_pct      : 0.6426
+-- source_file         : raw/trades/AAPL/2024-03-15.json
+-- dbt_updated_at      : 2024-03-15 15:00:00.000
+-- ############################################################################
+    )
+;
+[0m23:20:33.500946 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.392 seconds
+[0m23:20:33.505971 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122740cd0>]}
+[0m23:20:33.507106 [info ] [Thread-3 (]: 7 of 10 OK created sql table model FCT.fct_trades .............................. [[32mSUCCESS 1[0m in 1.43s]
+[0m23:20:33.507904 [debug] [Thread-3 (]: Finished running node model.stockstream.fct_trades
+[0m23:20:33.508710 [debug] [Thread-2 (]: Began running node model.stockstream.mart_daily_summary
+[0m23:20:33.509336 [info ] [Thread-2 (]: 8 of 10 START sql table model MART.mart_daily_summary .......................... [RUN]
+[0m23:20:33.509920 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.stockstream.dim_ticker, now model.stockstream.mart_daily_summary)
+[0m23:20:33.510403 [debug] [Thread-2 (]: Began compiling node model.stockstream.mart_daily_summary
+[0m23:20:33.517496 [debug] [Thread-2 (]: Writing injected SQL for node "model.stockstream.mart_daily_summary"
+[0m23:20:33.518860 [debug] [Thread-2 (]: Began executing node model.stockstream.mart_daily_summary
+[0m23:20:33.523183 [debug] [Thread-2 (]: Writing runtime sql for node "model.stockstream.mart_daily_summary"
+[0m23:20:33.529695 [debug] [Thread-2 (]: Using snowflake connection "model.stockstream.mart_daily_summary"
+[0m23:20:33.530839 [debug] [Thread-2 (]: On model.stockstream.mart_daily_summary: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.mart_daily_summary"} */
+create or replace transient table STOCKSTREAM.MART.mart_daily_summary
+    
+
+    
+    as (-- ############################################################################
+-- FILE: transformation/stockstream/models/mart/mart_daily_summary.sql
+--
+-- PURPOSE:
+--   Creates a daily summary of stock performance per ticker.
+--   Aggregates all intraday candles into one row per ticker per day.
+--   This is the most commonly queried table for dashboards.
+--
+-- SOURCE:
+--   FCT.FCT_TRADES    enriched OHLCV fact table
+--
+-- DESTINATION:
+--   STOCKSTREAM.MART.MART_DAILY_SUMMARY
+--
+-- WHAT THIS MODEL DOES:
+--   Takes 390 intraday candles per ticker per day and produces
+--   ONE summary row per ticker per day with:
+--     - Daily open (first candle open)
+--     - Daily close (last candle close)
+--     - Daily high (max of all candle highs)
+--     - Daily low (min of all candle lows)
+--     - Total volume (sum of all candle volumes)
+--     - Total dollar volume
+--     - Average candle return
+--     - Number of bullish vs bearish candles
+--     - Volatility metrics
+--
+-- GRAIN:
+--   One row per ticker per trade_date.
+--   Example: AAPL on 2024-03-15 = one row.
+--
+-- MATERIALIZATION:
+--   table — physical table, data stored in Snowflake
+--   This is the primary reporting table — dashboards query this.
+--
+-- HOW TO RUN:
+--   dbt run --select mart_daily_summary
+--
+-- HOW TO TEST:
+--   dbt test --select mart_daily_summary
+-- ############################################################################
+
+
+
+
+
+WITH daily_candles AS (
+
+    SELECT *
+    FROM STOCKSTREAM.FCT.fct_trades
+    -- References FCT.FCT_TRADES
+    -- dbt runs fct_trades before mart_daily_summary automatically
+
+),
+
+first_last_candle AS (
+
+    -- ─────────────────────────────────────────────────────────
+    -- Get the FIRST and LAST candle per ticker per day.
+    -- First candle open  = daily open price
+    -- Last candle close  = daily close price
+    --
+    -- We use FIRST_VALUE and LAST_VALUE window functions
+    -- to get these without a separate subquery.
+    -- ─────────────────────────────────────────────────────────
+
+    SELECT
+        ticker,
+        trade_date,
+
+        FIRST_VALUE(open) OVER (
+            PARTITION BY ticker, trade_date
+            ORDER BY candle_timestamp ASC
+            ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING
+        )                                               AS daily_open,
+        -- Opening price of the first candle of the day
+        -- This is the official daily open price
+        -- FIRST_VALUE gets the open from the earliest candle
+        -- PARTITION BY ticker, trade_date = restart per ticker per day
+        -- ORDER BY candle_timestamp ASC = earliest candle first
+
+        LAST_VALUE(close) OVER (
+            PARTITION BY ticker, trade_date
+            ORDER BY candle_timestamp ASC
+            ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING
+        )                                               AS daily_close
+        -- Closing price of the last candle of the day
+        -- This is the official daily close price
+        -- LAST_VALUE gets the close from the latest candle
+
+    FROM daily_candles
+
+),
+
+aggregated AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        dc.ticker,
+        dc.trade_date,
+
+        -- ── COMPANY CONTEXT ───────────────────────────────────
+
+        dc.company_name,
+        dc.sector,
+        dc.industry,
+        dc.market_cap_category,
+        dc.pe_category,
+        dc.has_dividend,
+
+        -- ── DATE CONTEXT ──────────────────────────────────────
+
+        dc.year,
+        dc.quarter,
+        dc.month_number,
+        dc.month_name,
+        dc.day_name,
+        dc.year_month,
+        dc.year_quarter,
+        dc.season,
+        dc.is_trading_day,
+
+        -- ── DAILY OHLCV ───────────────────────────────────────
+
+        MAX(fl.daily_open)                              AS daily_open,
+        -- Daily opening price from first candle
+        -- MAX used here because all rows for the same
+        -- ticker+date have the same daily_open value
+        -- Any aggregate function would give same result
+
+        MAX(dc.high)                                    AS daily_high,
+        -- Highest price reached during the entire trading day
+        -- MAX of all candle highs
+
+        MIN(dc.low)                                     AS daily_low,
+        -- Lowest price reached during the entire trading day
+        -- MIN of all candle lows
+
+        MAX(fl.daily_close)                             AS daily_close,
+        -- Daily closing price from last candle
+
+        SUM(dc.volume)                                  AS total_volume,
+        -- Total shares traded across all candles for the day
+        -- Sum of all 390 candle volumes
+
+        SUM(dc.dollar_volume)                           AS total_dollar_volume,
+        -- Total dollar value of all trades for the day
+        -- Sum of (volume × typical_price) for all candles
+
+        -- ── DAILY RETURN METRICS ──────────────────────────────
+
+        ROUND(
+            (MAX(fl.daily_close) - MAX(fl.daily_open))
+            / NULLIF(MAX(fl.daily_open), 0) * 100,
+            4
+        )                                               AS daily_return_pct,
+        -- Daily return as percentage
+        -- Formula: (daily_close - daily_open) / daily_open * 100
+        -- Positive = stock ended higher than it opened
+        -- Negative = stock ended lower than it opened
+
+        ROUND(
+            MAX(fl.daily_close) - MAX(fl.daily_open),
+            4
+        )                                               AS daily_return_abs,
+        -- Daily return in absolute dollars
+        -- daily_close - daily_open
+
+        CASE
+            WHEN MAX(fl.daily_close) > MAX(fl.daily_open)
+            THEN 'UP'
+            WHEN MAX(fl.daily_close) < MAX(fl.daily_open)
+            THEN 'DOWN'
+            ELSE 'FLAT'
+        END                                             AS daily_direction,
+        -- Whether the stock ended the day up, down, or flat
+        -- UP   = closed higher than opened
+        -- DOWN = closed lower than opened
+        -- FLAT = closed exactly where it opened (rare)
+
+        -- ── VOLATILITY METRICS ────────────────────────────────
+
+        ROUND(
+            MAX(dc.high) - MIN(dc.low),
+            4
+        )                                               AS daily_range,
+        -- Daily price range = daily_high - daily_low
+        -- Measures total intraday price movement in dollars
+        -- Wide range = high volatility day
+
+        ROUND(
+            (MAX(dc.high) - MIN(dc.low))
+            / NULLIF(MAX(fl.daily_close), 0) * 100,
+            4
+        )                                               AS daily_range_pct,
+        -- Daily range as percentage of closing price
+        -- More comparable across stocks of different price levels
+        -- Formula: (daily_high - daily_low) / daily_close * 100
+
+        ROUND(
+            AVG(dc.volatility_pct),
+            4
+        )                                               AS avg_candle_volatility,
+        -- Average intraday volatility across all candles
+        -- Measures how volatile each individual minute was
+        -- High avg_candle_volatility = choppy, unstable trading
+
+        -- ── CANDLE STATISTICS ─────────────────────────────────
+
+        COUNT(*)                                        AS total_candles,
+        -- Total number of 1-minute candles for this day
+        -- Should be approximately 390 for a full trading day
+        -- (6.5 trading hours × 60 minutes = 390 candles)
+        -- Less than 390 = partial day (early close or late start)
+
+        SUM(CASE WHEN dc.is_bullish THEN 1 ELSE 0 END) AS bullish_candles,
+        -- Count of candles where close > open
+        -- Higher ratio = more buying pressure during the day
+
+        SUM(CASE WHEN NOT dc.is_bullish THEN 1 ELSE 0 END) AS bearish_candles,
+        -- Count of candles where close <= open
+        -- Higher ratio = more selling pressure during the day
+
+        ROUND(
+            SUM(CASE WHEN dc.is_bullish THEN 1 ELSE 0 END)
+            / NULLIF(COUNT(*), 0) * 100,
+            2
+        )                                               AS bullish_candle_pct,
+        -- Percentage of candles that were bullish
+        -- > 50% = more buying pressure than selling
+        -- < 50% = more selling pressure than buying
+        -- Example: 65% bullish candles on an up day
+
+        ROUND(AVG(dc.volume), 0)                        AS avg_candle_volume,
+        -- Average volume per candle for the day
+        -- Useful for identifying high-activity time periods
+
+        MAX(dc.volume)                                  AS max_candle_volume,
+        -- Highest volume in a single candle for the day
+        -- Usually occurs at market open and close
+        -- Spikes in volume indicate significant events
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        MAX(dc.ingestion_timestamp)                     AS last_ingestion_at,
+        -- Most recent ingestion timestamp for this day's data
+        -- Tells you when the last update to this day's data occurred
+
+        CURRENT_TIMESTAMP()                             AS dbt_updated_at
+        -- When dbt last rebuilt this row
+
+    FROM daily_candles dc
+
+    LEFT JOIN first_last_candle fl
+        ON dc.ticker = fl.ticker
+        AND dc.trade_date = fl.trade_date
+        -- Join to get daily_open and daily_close
+        -- LEFT JOIN preserves all candle records
+
+    GROUP BY
+        dc.ticker,
+        dc.trade_date,
+        dc.company_name,
+        dc.sector,
+        dc.industry,
+        dc.market_cap_category,
+        dc.pe_category,
+        dc.has_dividend,
+        dc.year,
+        dc.quarter,
+        dc.month_number,
+        dc.month_name,
+        dc.day_name,
+        dc.year_month,
+        dc.year_quarter,
+        dc.season,
+        dc.is_trading_day
+    -- GROUP BY ticker + date + all dimension attributes
+    -- Aggregates 390 candle rows into 1 summary row per ticker per day
+
+)
+
+SELECT * FROM aggregated
+ORDER BY trade_date DESC, ticker ASC
+-- Most recent dates first, tickers alphabetically within each date
+
+-- ############################################################################
+-- SAMPLE OUTPUT (one row = one ticker on one day):
+--
+-- ticker               : AAPL
+-- trade_date           : 2024-03-15
+-- company_name         : Apple Inc.
+-- sector               : Technology
+-- market_cap_category  : MEGA_CAP
+-- daily_open           : 189.45
+-- daily_high           : 192.30
+-- daily_low            : 188.10
+-- daily_close          : 191.85
+-- total_volume         : 45230000
+-- total_dollar_volume  : 8674567000.00
+-- daily_return_pct     : 1.2671
+-- daily_return_abs     : 2.4000
+-- daily_direction      : UP
+-- daily_range          : 4.2000
+-- daily_range_pct      : 2.1891
+-- avg_candle_volatility: 0.3421
+-- total_candles        : 390
+-- bullish_candles      : 241
+-- bearish_candles      : 149
+-- bullish_candle_pct   : 61.79
+-- avg_candle_volume    : 115974
+-- max_candle_volume    : 892340
+-- dbt_updated_at       : 2024-03-15 15:00:00.000
+-- ############################################################################
+    )
+;
+[0m23:20:33.816974 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.708 seconds
+[0m23:20:33.818656 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x123062b10>]}
+[0m23:20:33.819084 [info ] [Thread-4 (]: 6 of 10 OK created sql table model FCT.fct_quotes .............................. [[32mSUCCESS 1[0m in 1.74s]
+[0m23:20:33.819445 [debug] [Thread-4 (]: Finished running node model.stockstream.fct_quotes
+[0m23:20:34.323097 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.791 seconds
+[0m23:20:34.327656 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122a4c390>]}
+[0m23:20:34.328905 [info ] [Thread-2 (]: 8 of 10 OK created sql table model MART.mart_daily_summary ..................... [[32mSUCCESS 1[0m in 0.82s]
+[0m23:20:34.329911 [debug] [Thread-2 (]: Finished running node model.stockstream.mart_daily_summary
+[0m23:20:34.330982 [debug] [Thread-3 (]: Began running node model.stockstream.mart_sector_performance
+[0m23:20:34.331578 [debug] [Thread-1 (]: Began running node model.stockstream.mart_top_movers
+[0m23:20:34.332195 [info ] [Thread-3 (]: 9 of 10 START sql table model MART.mart_sector_performance ..................... [RUN]
+[0m23:20:34.333017 [info ] [Thread-1 (]: 10 of 10 START sql table model MART.mart_top_movers ............................ [RUN]
+[0m23:20:34.333663 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.stockstream.fct_trades, now model.stockstream.mart_sector_performance)
+[0m23:20:34.334204 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.stockstream.dim_date, now model.stockstream.mart_top_movers)
+[0m23:20:34.334709 [debug] [Thread-3 (]: Began compiling node model.stockstream.mart_sector_performance
+[0m23:20:34.335390 [debug] [Thread-1 (]: Began compiling node model.stockstream.mart_top_movers
+[0m23:20:34.341921 [debug] [Thread-3 (]: Writing injected SQL for node "model.stockstream.mart_sector_performance"
+[0m23:20:34.346990 [debug] [Thread-1 (]: Writing injected SQL for node "model.stockstream.mart_top_movers"
+[0m23:20:34.348090 [debug] [Thread-3 (]: Began executing node model.stockstream.mart_sector_performance
+[0m23:20:34.350960 [debug] [Thread-3 (]: Writing runtime sql for node "model.stockstream.mart_sector_performance"
+[0m23:20:34.351327 [debug] [Thread-1 (]: Began executing node model.stockstream.mart_top_movers
+[0m23:20:34.353877 [debug] [Thread-1 (]: Writing runtime sql for node "model.stockstream.mart_top_movers"
+[0m23:20:34.358863 [debug] [Thread-3 (]: Using snowflake connection "model.stockstream.mart_sector_performance"
+[0m23:20:34.359904 [debug] [Thread-3 (]: On model.stockstream.mart_sector_performance: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.mart_sector_performance"} */
+create or replace transient table STOCKSTREAM.MART.mart_sector_performance
+    
+
+    
+    as (-- ############################################################################
+-- FILE: transformation/stockstream/models/mart/mart_sector_performance.sql
+--
+-- PURPOSE:
+--   Aggregates daily stock performance by sector.
+--   Answers questions like:
+--     "Which sector performed best today?"
+--     "Is Technology outperforming Healthcare this month?"
+--     "Which sector has the highest average volume?"
+--
+-- SOURCE:
+--   MART.MART_DAILY_SUMMARY    pre-aggregated daily summary per ticker
+--
+-- DESTINATION:
+--   STOCKSTREAM.MART.MART_SECTOR_PERFORMANCE
+--
+-- WHAT THIS MODEL DOES:
+--   Groups MART_DAILY_SUMMARY by sector and trade_date.
+--   For each sector on each day it computes:
+--     - Average return across all tickers in the sector
+--     - Best and worst performing ticker in the sector
+--     - Total sector volume
+--     - Count of gainers vs losers
+--     - Sector momentum score
+--
+-- GRAIN:
+--   One row per sector per trade_date.
+--   Example: Technology on 2024-03-15 = one row.
+--
+-- MATERIALIZATION:
+--   table — physical table, rebuilt on every dbt run
+--
+-- HOW TO RUN:
+--   dbt run --select mart_sector_performance
+--
+-- HOW TO TEST:
+--   dbt test --select mart_sector_performance
+-- ############################################################################
+
+
+
+
+
+WITH daily_summary AS (
+
+    SELECT *
+    FROM STOCKSTREAM.MART.mart_daily_summary
+    -- References MART.MART_DAILY_SUMMARY
+    -- dbt runs mart_daily_summary before mart_sector_performance
+
+),
+
+sector_aggregated AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        sector,
+        -- Broad economic sector
+        -- Example: "Technology", "Healthcare"
+
+        trade_date,
+        -- The trading day this row represents
+
+        -- ── DATE CONTEXT ──────────────────────────────────────
+
+        year,
+        quarter,
+        month_number,
+        month_name,
+        day_name,
+        year_month,
+        year_quarter,
+        season,
+
+        -- ── TICKER COUNT ──────────────────────────────────────
+
+        COUNT(DISTINCT ticker)                          AS ticker_count,
+        -- Number of tickers tracked in this sector on this day
+        -- Example: Technology has 5 tickers: AAPL, GOOGL, MSFT, NVDA, META
+
+        -- ── RETURN METRICS ────────────────────────────────────
+
+        ROUND(AVG(daily_return_pct), 4)                 AS avg_return_pct,
+        -- Average daily return across all tickers in the sector
+        -- This is the headline sector performance metric
+        -- Example: Technology avg return = +1.8% on 2024-03-15
+        -- Positive = sector moved up on average
+        -- Negative = sector moved down on average
+
+        ROUND(MAX(daily_return_pct), 4)                 AS best_return_pct,
+        -- Highest daily return among all tickers in the sector
+        -- Identifies the strongest performer within the sector
+
+        ROUND(MIN(daily_return_pct), 4)                 AS worst_return_pct,
+        -- Lowest daily return among all tickers in the sector
+        -- Identifies the weakest performer within the sector
+
+        ROUND(
+            MAX(daily_return_pct) - MIN(daily_return_pct),
+            4
+        )                                               AS return_dispersion,
+        -- Difference between best and worst return in the sector
+        -- High dispersion = tickers moving independently
+        -- Low dispersion  = all tickers moving together (sector rotation)
+        -- Example: best=+3.2%, worst=-1.5% → dispersion=4.7%
+
+        -- ── BEST AND WORST TICKER ─────────────────────────────
+
+        MAX(
+            CASE
+                WHEN daily_return_pct = (
+                    SELECT MAX(daily_return_pct)
+                    FROM daily_summary ds2
+                    WHERE ds2.sector = daily_summary.sector
+                    AND ds2.trade_date = daily_summary.trade_date
+                )
+                THEN ticker
+                ELSE NULL
+            END
+        )                                               AS best_ticker,
+        -- Ticker with the highest return in this sector on this day
+        -- Subquery finds the max return for this sector+date
+        -- CASE returns the ticker only when it matches the max
+        -- MAX() collapses the NULLs to get the single ticker name
+
+        MAX(
+            CASE
+                WHEN daily_return_pct = (
+                    SELECT MIN(daily_return_pct)
+                    FROM daily_summary ds2
+                    WHERE ds2.sector = daily_summary.sector
+                    AND ds2.trade_date = daily_summary.trade_date
+                )
+                THEN ticker
+                ELSE NULL
+            END
+        )                                               AS worst_ticker,
+        -- Ticker with the lowest return in this sector on this day
+
+        -- ── VOLUME METRICS ────────────────────────────────────
+
+        SUM(total_volume)                               AS total_sector_volume,
+        -- Total shares traded across all tickers in the sector
+        -- High sector volume = strong investor interest in this sector
+
+        SUM(total_dollar_volume)                        AS total_sector_dollar_volume,
+        -- Total dollar value traded across all tickers in the sector
+        -- More meaningful than raw volume for cross-sector comparison
+
+        ROUND(AVG(total_dollar_volume), 2)              AS avg_ticker_dollar_volume,
+        -- Average dollar volume per ticker in the sector
+        -- Controls for the number of tickers per sector
+
+        -- ── GAINER VS LOSER COUNT ─────────────────────────────
+
+        SUM(
+            CASE WHEN daily_direction = 'UP' THEN 1 ELSE 0 END
+        )                                               AS gainers_count,
+        -- Number of tickers that went up in this sector today
+        -- Example: 4 out of 5 Technology tickers went up
+
+        SUM(
+            CASE WHEN daily_direction = 'DOWN' THEN 1 ELSE 0 END
+        )                                               AS losers_count,
+        -- Number of tickers that went down in this sector today
+
+        SUM(
+            CASE WHEN daily_direction = 'FLAT' THEN 1 ELSE 0 END
+        )                                               AS flat_count,
+        -- Number of tickers that ended flat in this sector today
+
+        ROUND(
+            SUM(CASE WHEN daily_direction = 'UP' THEN 1 ELSE 0 END)
+            / NULLIF(COUNT(DISTINCT ticker), 0) * 100,
+            1
+        )                                               AS gainer_pct,
+        -- Percentage of tickers in the sector that gained today
+        -- 100% = every ticker in the sector went up (rare)
+        -- 0%   = every ticker in the sector went down (sector selloff)
+        -- > 50% = more gainers than losers in this sector
+
+        -- ── VOLATILITY METRICS ────────────────────────────────
+
+        ROUND(AVG(daily_range_pct), 4)                  AS avg_daily_range_pct,
+        -- Average intraday price range across all sector tickers
+        -- High avg_daily_range_pct = volatile sector day
+
+        ROUND(AVG(avg_candle_volatility), 4)             AS avg_candle_volatility,
+        -- Average candle-level volatility across all sector tickers
+        -- Measures minute-by-minute choppiness in the sector
+
+        -- ── SECTOR MOMENTUM SCORE ─────────────────────────────
+
+        ROUND(
+            AVG(daily_return_pct)
+            * (
+                SUM(CASE WHEN daily_direction = 'UP' THEN 1 ELSE 0 END)
+                / NULLIF(COUNT(DISTINCT ticker), 0)
+            ),
+            4
+        )                                               AS momentum_score,
+        -- Composite score combining average return and breadth.
+        -- Formula: avg_return × (gainers / total_tickers)
+        --
+        -- Why this works:
+        -- A sector with avg_return=+2% but only 1 out of 5 tickers up
+        -- has momentum_score = 2.0 × 0.2 = 0.4 (weak breadth)
+        --
+        -- A sector with avg_return=+1% and 5 out of 5 tickers up
+        -- has momentum_score = 1.0 × 1.0 = 1.0 (strong breadth)
+        --
+        -- Higher momentum_score = broad sector participation in the move
+        -- More reliable signal than average return alone
+
+        -- ── SECTOR CLASSIFICATION ─────────────────────────────
+
+        CASE
+            WHEN ROUND(AVG(daily_return_pct), 4) >= 1.5
+            THEN 'STRONG_OUTPERFORM'
+            -- Sector up 1.5% or more — strong day for this sector
+
+            WHEN ROUND(AVG(daily_return_pct), 4) >= 0.5
+            THEN 'OUTPERFORM'
+            -- Sector up 0.5% to 1.5% — moderately positive day
+
+            WHEN ROUND(AVG(daily_return_pct), 4) >= -0.5
+            THEN 'NEUTRAL'
+            -- Sector between -0.5% and +0.5% — flat day
+
+            WHEN ROUND(AVG(daily_return_pct), 4) >= -1.5
+            THEN 'UNDERPERFORM'
+            -- Sector down 0.5% to 1.5% — moderately negative day
+
+            ELSE 'STRONG_UNDERPERFORM'
+            -- Sector down 1.5% or more — bad day for this sector
+        END                                             AS sector_classification,
+        -- Quick label for how the sector performed today
+        -- Used for dashboard color coding and filtering
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        CURRENT_TIMESTAMP()                             AS dbt_updated_at
+
+    FROM daily_summary
+    WHERE
+        sector != 'Unknown'
+        -- Exclude tickers where sector could not be determined
+        AND is_trading_day = TRUE
+        -- Only include actual trading days
+
+    GROUP BY
+        sector,
+        trade_date,
+        year,
+        quarter,
+        month_number,
+        month_name,
+        day_name,
+        year_month,
+        year_quarter,
+        season
+
+)
+
+SELECT * FROM sector_aggregated
+ORDER BY
+    trade_date DESC,
+    avg_return_pct DESC
+-- Most recent dates first
+-- Within each date, best performing sectors first
+
+-- ############################################################################
+-- SAMPLE OUTPUT (sectors on one day):
+--
+-- sector       trade_date  ticker_count  avg_return_pct  gainers_count  sector_classification
+-- ─────────────────────────────────────────────────────────────────────────────────────────
+-- Technology   2024-03-15  5             +1.84%          4              STRONG_OUTPERFORM
+-- Healthcare   2024-03-15  1             +0.92%          1              OUTPERFORM
+-- Consumer     2024-03-15  2             -0.23%          1              NEUTRAL
+-- ############################################################################
+    )
+;
+[0m23:20:34.364276 [debug] [Thread-1 (]: Using snowflake connection "model.stockstream.mart_top_movers"
+[0m23:20:34.365486 [debug] [Thread-1 (]: On model.stockstream.mart_top_movers: /* {"app": "dbt", "dbt_version": "1.9.10", "profile_name": "stockstream", "target_name": "dev", "node_id": "model.stockstream.mart_top_movers"} */
+create or replace transient table STOCKSTREAM.MART.mart_top_movers
+    
+
+    
+    as (-- ############################################################################
+-- FILE: transformation/stockstream/models/mart/mart_top_movers.sql
+--
+-- PURPOSE:
+--   Identifies the biggest gainers and losers for each trading day.
+--   Ranks all tickers by daily return percentage.
+--   Used for "top movers" dashboards and alerts.
+--
+-- SOURCE:
+--   MART.MART_DAILY_SUMMARY    pre-aggregated daily summary per ticker
+--
+-- DESTINATION:
+--   STOCKSTREAM.MART.MART_TOP_MOVERS
+--
+-- WHAT THIS MODEL DOES:
+--   For each trading day:
+--     1. Takes all tickers with their daily return
+--     2. Ranks them from biggest gainer to biggest loser
+--     3. Adds a rank column (1 = best performer)
+--     4. Adds a category (TOP_GAINER, TOP_LOSER, NEUTRAL)
+--     5. Adds context metrics for each mover
+--
+-- GRAIN:
+--   One row per ticker per trade_date.
+--   Same grain as MART_DAILY_SUMMARY but with rank columns added.
+--
+-- MATERIALIZATION:
+--   table — physical table, rebuilt on every dbt run
+--
+-- HOW TO RUN:
+--   dbt run --select mart_top_movers
+--
+-- HOW TO TEST:
+--   dbt test --select mart_top_movers
+-- ############################################################################
+
+
+
+
+
+WITH daily_summary AS (
+
+    SELECT *
+    FROM STOCKSTREAM.MART.mart_daily_summary
+    -- References MART.MART_DAILY_SUMMARY
+    -- dbt runs mart_daily_summary before mart_top_movers
+
+),
+
+ranked AS (
+
+    SELECT
+
+        -- ── IDENTIFIERS ───────────────────────────────────────
+
+        ticker,
+        trade_date,
+        company_name,
+        sector,
+        industry,
+        market_cap_category,
+
+        -- ── DAILY PERFORMANCE ─────────────────────────────────
+
+        daily_open,
+        daily_high,
+        daily_low,
+        daily_close,
+        daily_return_pct,
+        daily_return_abs,
+        daily_direction,
+        daily_range,
+        daily_range_pct,
+        total_volume,
+        total_dollar_volume,
+        bullish_candle_pct,
+
+        -- ── RANKING ───────────────────────────────────────────
+
+        RANK() OVER (
+            PARTITION BY trade_date
+            ORDER BY daily_return_pct DESC
+        )                                               AS return_rank,
+        -- Ranks tickers from best to worst performer each day.
+        -- RANK() gives same rank to ties.
+        -- PARTITION BY trade_date = restart ranking for each day.
+        -- ORDER BY daily_return_pct DESC = highest return gets rank 1.
+        --
+        -- Example for 2024-03-15:
+        --   NVDA  +3.2%  rank 1
+        --   MSFT  +2.1%  rank 2
+        --   AAPL  +1.3%  rank 3
+        --   AMZN  -0.5%  rank 4
+        --   TSLA  -2.8%  rank 5
+
+        RANK() OVER (
+            PARTITION BY trade_date
+            ORDER BY daily_return_pct ASC
+        )                                               AS loss_rank,
+        -- Ranks tickers from worst to best performer each day.
+        -- loss_rank 1 = biggest loser of the day.
+        -- ORDER BY daily_return_pct ASC = lowest return gets rank 1.
+        --
+        -- Example for 2024-03-15:
+        --   TSLA  -2.8%  rank 1 (biggest loser)
+        --   AMZN  -0.5%  rank 2
+        --   AAPL  +1.3%  rank 3
+        --   MSFT  +2.1%  rank 4
+        --   NVDA  +3.2%  rank 5
+
+        RANK() OVER (
+            PARTITION BY trade_date
+            ORDER BY total_dollar_volume DESC
+        )                                               AS volume_rank,
+        -- Ranks tickers by dollar volume traded each day.
+        -- volume_rank 1 = most actively traded stock.
+        -- High volume on a big move = strong conviction.
+
+        RANK() OVER (
+            PARTITION BY trade_date
+            ORDER BY daily_range_pct DESC
+        )                                               AS volatility_rank,
+        -- Ranks tickers by intraday price range percentage.
+        -- volatility_rank 1 = most volatile stock of the day.
+        -- High volatility = big price swings during the day.
+
+        COUNT(*) OVER (
+            PARTITION BY trade_date
+        )                                               AS total_tickers_that_day,
+        -- Total number of tickers tracked on this date.
+        -- Used to calculate percentile rank below.
+        -- Example: if 8 tickers, total_tickers_that_day = 8.
+
+        -- ── MOVER CATEGORY ────────────────────────────────────
+
+        CASE
+            WHEN daily_return_pct >= 2.0
+            THEN 'STRONG_GAINER'
+            -- Up 2% or more — significant positive move
+            -- Likely driven by news, earnings, or sector momentum
+
+            WHEN daily_return_pct >= 0.5
+            THEN 'GAINER'
+            -- Up 0.5% to 2% — moderate positive move
+
+            WHEN daily_return_pct >= -0.5
+            THEN 'NEUTRAL'
+            -- Between -0.5% and +0.5% — relatively flat day
+
+            WHEN daily_return_pct >= -2.0
+            THEN 'LOSER'
+            -- Down 0.5% to 2% — moderate negative move
+
+            ELSE 'STRONG_LOSER'
+            -- Down 2% or more — significant negative move
+            -- Likely driven by bad news, earnings miss, or sector selloff
+        END                                             AS mover_category,
+        -- Classifies each ticker's daily performance.
+        -- Used for filtering in dashboards:
+        --   "Show me all STRONG_GAINERs today"
+        --   "Alert me when any ticker is a STRONG_LOSER"
+
+        -- ── PERCENTILE RANK ───────────────────────────────────
+
+        ROUND(
+            (
+                COUNT(*) OVER (PARTITION BY trade_date)
+                - RANK() OVER (
+                    PARTITION BY trade_date
+                    ORDER BY daily_return_pct DESC
+                ) + 1
+            )
+            / NULLIF(
+                COUNT(*) OVER (PARTITION BY trade_date),
+                0
+            ) * 100,
+            1
+        )                                               AS return_percentile,
+        -- Percentile rank of this ticker's return for the day.
+        -- 100th percentile = best performer.
+        -- 50th percentile = middle of the pack.
+        -- 1st percentile  = worst performer.
+        --
+        -- Example with 8 tickers:
+        --   rank 1 (best)  → 100th percentile
+        --   rank 4         → 62.5th percentile
+        --   rank 8 (worst) → 12.5th percentile
+
+        -- ── DATE CONTEXT ──────────────────────────────────────
+
+        year,
+        quarter,
+        month_name,
+        day_name,
+        year_month,
+        season,
+        is_trading_day,
+
+        -- ── METADATA ──────────────────────────────────────────
+
+        dbt_updated_at
+
+    FROM daily_summary
+    WHERE is_trading_day = TRUE
+    -- Only include actual trading days
+    -- Excludes weekends and market holidays
+
+),
+
+final AS (
+
+    SELECT
+        *,
+
+        CASE
+            WHEN return_rank = 1
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_top_gainer,
+        -- TRUE for the best performing ticker each day
+        -- Used for daily "top gainer" highlight in dashboards
+
+        CASE
+            WHEN loss_rank = 1
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_top_loser,
+        -- TRUE for the worst performing ticker each day
+        -- Used for daily "top loser" highlight in dashboards
+
+        CASE
+            WHEN volume_rank = 1
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_most_active,
+        -- TRUE for the most actively traded ticker each day
+        -- High volume = most institutional interest that day
+
+        CASE
+            WHEN volatility_rank = 1
+            THEN TRUE
+            ELSE FALSE
+        END                                             AS is_most_volatile
+        -- TRUE for the most volatile ticker each day
+        -- Highest intraday price range percentage
+
+    FROM ranked
+
+)
+
+SELECT * FROM final
+ORDER BY
+    trade_date DESC,
+    return_rank ASC
+-- Most recent dates first
+-- Within each date, best performers first
+
+-- ############################################################################
+-- SAMPLE OUTPUT (8 tickers on one day):
+--
+-- trade_date    ticker  daily_return_pct  return_rank  mover_category
+-- ──────────────────────────────────────────────────────────────────────
+-- 2024-03-15    NVDA    +3.21%            1            STRONG_GAINER
+-- 2024-03-15    MSFT    +2.15%            2            STRONG_GAINER
+-- 2024-03-15    AAPL    +1.27%            3            GAINER
+-- 2024-03-15    GOOGL   +0.83%            4            GAINER
+-- 2024-03-15    AMZN    +0.12%            5            NEUTRAL
+-- 2024-03-15    META    -0.34%            6            NEUTRAL
+-- 2024-03-15    NFLX    -1.45%            7            LOSER
+-- 2024-03-15    TSLA    -2.89%            8            STRONG_LOSER
+-- ############################################################################
+    )
+;
+[0m23:20:35.037877 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.671 seconds
+[0m23:20:35.043389 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x123010850>]}
+[0m23:20:35.045012 [info ] [Thread-1 (]: 10 of 10 OK created sql table model MART.mart_top_movers ....................... [[32mSUCCESS 1[0m in 0.71s]
+[0m23:20:35.046375 [debug] [Thread-1 (]: Finished running node model.stockstream.mart_top_movers
+[0m23:20:35.345297 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 0.980 seconds
+[0m23:20:35.349687 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'dafaa4b0-8d81-4845-914e-1874469e236a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x122d664d0>]}
+[0m23:20:35.351007 [info ] [Thread-3 (]: 9 of 10 OK created sql table model MART.mart_sector_performance ................ [[32mSUCCESS 1[0m in 1.02s]
+[0m23:20:35.351977 [debug] [Thread-3 (]: Finished running node model.stockstream.mart_sector_performance
+[0m23:20:35.353621 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:20:35.354067 [debug] [MainThread]: Connection 'model.stockstream.mart_top_movers' was left open.
+[0m23:20:35.354489 [debug] [MainThread]: On model.stockstream.mart_top_movers: Close
+[0m23:20:35.446272 [debug] [MainThread]: Connection 'model.stockstream.mart_daily_summary' was left open.
+[0m23:20:35.447048 [debug] [MainThread]: On model.stockstream.mart_daily_summary: Close
+[0m23:20:35.538714 [debug] [MainThread]: Connection 'model.stockstream.mart_sector_performance' was left open.
+[0m23:20:35.539441 [debug] [MainThread]: On model.stockstream.mart_sector_performance: Close
+[0m23:20:35.629183 [debug] [MainThread]: Connection 'model.stockstream.fct_quotes' was left open.
+[0m23:20:35.629755 [debug] [MainThread]: On model.stockstream.fct_quotes: Close
+[0m23:20:35.709964 [info ] [MainThread]: 
+[0m23:20:35.710719 [info ] [MainThread]: Finished running 7 table models, 3 view models in 0 hours 0 minutes and 8.11 seconds (8.11s).
+[0m23:20:35.712992 [debug] [MainThread]: Command end result
+[0m23:20:35.746051 [debug] [MainThread]: Wrote artifact WritableManifest to transformation/stockstream/target/manifest.json
+[0m23:20:35.747738 [debug] [MainThread]: Wrote artifact SemanticManifest to transformation/stockstream/target/semantic_manifest.json
+[0m23:20:35.753158 [debug] [MainThread]: Wrote artifact RunExecutionResult to transformation/stockstream/target/run_results.json
+[0m23:20:35.753447 [info ] [MainThread]: 
+[0m23:20:35.753759 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m23:20:35.754005 [info ] [MainThread]: 
+[0m23:20:35.754250 [info ] [MainThread]: Done. PASS=10 WARN=0 ERROR=0 SKIP=0 TOTAL=10
+[0m23:20:35.756424 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 9.192237, "process_in_blocks": "0", "process_kernel_time": 0.461292, "process_mem_max_rss": "180502528", "process_out_blocks": "0", "process_user_time": 2.540458}
+[0m23:20:35.756822 [debug] [MainThread]: Command `dbt run` succeeded at 23:20:35.756752 after 9.19 seconds
+[0m23:20:35.757156 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107988b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10798b350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1001966d0>]}
+[0m23:20:35.757463 [debug] [MainThread]: Flushing usage events
+[0m23:20:36.313414 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:29:43.785218 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105033390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050860d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105086810>]}
+
+
+============================== 23:29:43.788007 | 369001ad-39d6-4070-9bc1-9615580890cc ==============================
+[0m23:29:43.788007 [info ] [MainThread]: Running with dbt=1.9.10
+[0m23:29:43.788330 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'empty': 'None', 'log_format': 'default', 'fail_fast': 'False', 'indirect_selection': 'eager', 'profiles_dir': '/Users/atipahadiya/Documents/DE-ClassWork/week-8/capstone1-class/FASTAPI_KAFKA_S3/stockstream/transformation/stockstream', 'target_path': 'None', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'version_check': 'True', 'log_cache_events': 'False', 'introspect': 'True', 'printer_width': '80', 'debug': 'False', 'cache_selected_only': 'False', 'static_parser': 'True', 'log_path': '/Users/atipahadiya/Documents/DE-ClassWork/week-8/capstone1-class/FASTAPI_KAFKA_S3/stockstream/transformation/stockstream/logs', 'write_json': 'True', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'use_experimental_parser': 'False', 'no_print': 'None'}
+[0m23:29:43.799122 [info ] [MainThread]: dbt version: 1.9.10
+[0m23:29:43.799819 [info ] [MainThread]: python version: 3.11.15
+[0m23:29:43.800057 [info ] [MainThread]: python path: /opt/homebrew/opt/python@3.11/bin/python3.11
+[0m23:29:43.800211 [info ] [MainThread]: os info: macOS-14.1.2-arm64-arm-64bit
+[0m23:29:43.803358 [error] [MainThread]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'SNOWFLAKE_USER'
+[0m23:29:43.813495 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.06470929, "process_in_blocks": "0", "process_kernel_time": 0.14967, "process_mem_max_rss": "106201088", "process_out_blocks": "0", "process_user_time": 0.657911}
+[0m23:29:43.813766 [debug] [MainThread]: Command `dbt debug` failed at 23:29:43.813716 after 0.07 seconds
+[0m23:29:43.813948 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10502b410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050b3c90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10514afd0>]}
+[0m23:29:43.814125 [debug] [MainThread]: Flushing usage events
+[0m23:29:44.304061 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description:  Dimension table containing customer information.
+                  This model is derived from the staged customers dataset
+                  and provides descriptive attributes about customers such
+                  as location and unique identifiers.
+    columns:
+      - name: customer_id
+        description: Unique identifier for the customer.
+
+      - name: customer_city
+        description: City where the customer resides.
+
+      - name: customer_state
+        description: State where the customer resides.
+
+
+  - name: dim_products
+    description: Product dimension table containing product attributes.
+                This model is derived from the staged products dataset and includes
+                descriptive attributes about products such as category and unique identifiers.
+
+    columns:
+      - name: product_id
+        description: Unique identifier for the product.
+
+      - name: product_category_name
+        description: Category name of the product.
+
+
+  - name: dim_sellers
+    description: Seller dimension table containing seller location information.
+                This model is derived from the staged sellers dataset and includes
+                descriptive attributes about sellers such as location and unique identifiers.
+
+    columns:
+      - name: seller_id
+        description: Unique identifier for the seller.
+
+      - name: seller_city
+        description: City where the seller operates.
